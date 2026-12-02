@@ -5,7 +5,7 @@
 - 網址：https://shuanmaker-web.github.io/exam-review/
 - 目前收錄：松山高中 115-1 高三英文第二次期中考（1–72 題）
 - 分頁：詞彙題、綜合測驗、文意選填、篇章結構、閱讀測驗、混合題、非選擇題、答案總表
-- 學生使用說明（開啟、加入主畫面）：[guide.jpg](guide.jpg)
+- 學生使用說明（開啟、加入主畫面）：[guide.jpg](guide.jpg)、[guide.pdf](guide.pdf)（可點連結）
 - 點空格／題號／右側卡片揭曉；「全部答案」一次顯示；← → 鍵收回／揭曉下一題；閱讀題揭曉後會在文章中標出證據句
 
 ## 檔案
@@ -17,7 +17,7 @@
 在 `data.js` 的 `EXAMS` 陣列加一筆，上方會多一顆考卷按鈕。
 
 ## 學生使用說明
-`guide.jpg`：給學生的一張圖，含 QR code 與 iPhone Safari／Android Chrome 加入主畫面的步驟。
+`guide.jpg`／`guide.pdf`：給學生的一張圖（PDF 版的 QR code、網址、按鈕都可直接點開），含 QR code 與 iPhone Safari／Android Chrome 加入主畫面的步驟。
 
 ## 改版
 修改內容後把 `sw.js` 第一行的 `exam-review-v1` 版本號往上加，iPad 才會抓到新版。
