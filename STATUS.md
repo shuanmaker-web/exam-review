@@ -5,3 +5,7 @@
 3. 原卷錯字已修正：第 3 題 fall → fail、第 5 題 serbacks → setbacks、第 10 題 recommanded → recommended、第 4 題選項 Integration → integration。
 4. 第 30 題答案為 (B) vulnerable（照片上學生的字跡像 D，但沒有紅筆，請確認批改）。
 5. 中譯英 71–72 的「關鍵片段」與給分方式沒有放進 App，只有參考譯文、說明與替換說法。
+
+# 進度
+
+- v2（2026-12-02）：新增 `guide.jpg` 學生使用說明圖（開啟、分享、加入主畫面），README 加上連結。
