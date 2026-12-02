@@ -32,13 +32,11 @@ header{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px s
 .top{display:flex;align-items:stretch;border-bottom:1px solid var(--line);min-height:68px}
 .brand{display:flex;flex-direction:column;justify-content:center;padding:10px 26px;border-right:1px solid var(--line);flex:none}
 h1{margin:0;font-size:clamp(24px,3.2vw,36px);line-height:1;font-weight:800;letter-spacing:-.04em}
-.brand small{font:600 10.5px var(--mono);letter-spacing:.14em;margin-top:7px;white-space:nowrap}
-.brand small:before{content:"/ ";color:var(--accent)}
 .exams{display:flex;align-items:center;flex-wrap:wrap;gap:8px;padding:10px 20px;flex:1}
 .exams button{border:1px solid var(--line);background:transparent;border-radius:0;padding:8px 14px;min-height:44px;font:600 13px var(--sans);text-align:left;line-height:1.3}
 .exams button small{display:block;font:600 10px var(--mono);letter-spacing:.06em;opacity:.7}
 .exams button:hover{background:var(--hov)}
-.exams button[aria-pressed=true]{background:var(--accent);color:#111}
+.exams button[aria-pressed=true]{background:var(--accent);color:#efeee7}
 .tools{display:flex;flex:none}
 .tools button{border:0;border-left:1px solid var(--line);background:transparent;border-radius:0;min-width:60px;padding:0 16px;font:700 14px var(--mono);letter-spacing:.04em}
 .tools button:hover{background:var(--ink);color:var(--bg)}
@@ -140,6 +138,10 @@ main{padding:22px max(3vw,16px) 60px;max-width:1360px;margin:0 auto}
 .gl i{font:700 11px var(--mono);font-style:normal;min-width:2em}
 .gl em{font-style:normal;color:var(--muted);margin-left:auto;text-align:right}
 .gl span.ok em{color:#333}
+.note .qt{font-weight:600}
+.note .qb{display:flex;flex-direction:column;gap:6px;font-size:calc(var(--fs) * .78);line-height:1.55}
+.note .qb .gl{font-size:1em}
+.note .qb .gl i{font-size:.8em}
 .alt{display:flex;flex-wrap:wrap;gap:4px;font-size:13px}
 .alt b{flex-basis:100%;font:600 10px var(--mono);letter-spacing:.1em}
 .alt span{border:1px dashed var(--line);padding:1px 7px}
@@ -166,7 +168,7 @@ main{padding:22px max(3vw,16px) 60px;max-width:1360px;margin:0 auto}
 <body>
 <header id="hdr">
   <div class="top">
-    <div class="brand"><h1>段考講評</h1><small>EXAM REVIEW</small></div>
+    <div class="brand"><h1>EXAM REVIEW</h1></div>
     <div class="exams" id="exams"></div>
     <div class="tools"><button id="fsm" aria-label="字變小">A−</button><button id="fsp" aria-label="字變大">A+</button><button id="theme" aria-label="切換夜間模式">☾</button></div>
   </div>
@@ -209,22 +211,27 @@ function qHtml(it){const on=isOn(it.n);
  if(it.s)return `<div class="q${on?' on':''}"><p class="stem">${qn(it)}${fmt(it.s)}</p>${it.o?opts(it):''}</div>`;
  if(it.o)return `<div class="q${on?' on':''}"><div class="orow">${qn(it)}${opts(it)}</div></div>`;
  return ''}
-function paper(g){let h='';
+function paper(g,side){let h='';
  if(g.bank){const sent=g.bank[0][1].length>30;
   h+=`<div class="bank${sent?' sent':''}">${g.bank.map(b=>{const u=g.items.find(it=>it.a===b[0]&&isOn(it.n));return `<span class="bk${u?' used':''}"><i>(${b[0]})</i><span class="w">${b[1]}</span>${u?`<em>${u.n}</em>`:''}</span>`}).join('')}</div>`}
  if(g.text)h+=`<div class="txt">${g.text.map(p=>`<p>${fmt(p)}</p>`).join('')}</div>`;
  if(g.cards)h+=`<div class="cmts">${g.cards.map(c=>`<div class="cmt"><b><i>(${c[0]})</i> ${c[1]}</b><p>${fmt(c[2])}</p></div>`).join('')}</div>`;
- const qs=g.items.map(qHtml).join('');if(qs)h+=`<div class="qs">${qs}</div>`;
+ const qs=g.items.filter(it=>!(side&&it.o)).map(qHtml).join('');if(qs)h+=`<div class="qs">${qs}</div>`;
  return h}
 
 /* ---------- notes ---------- */
-function note(n){const {it,g}=IDX[n],on=isOn(n);
+const plain=t=>t.replace(/\[\[[\d ]+\|([\s\S]*?)\]\]/g,'$1');
+function qbox(it,on){let h='<span class="qb">';if(it.s)h+=`<span class="qt">${plain(it.s)}</span>`;
+ h+=`<span class="gl">${it.o.map((o,i)=>`<span class="${on&&L[i]===it.a?'ok':''}"><i>(${L[i]})</i>${o}${on&&it.g?`<em>${it.g[i]}</em>`:''}</span>`).join('')}</span>`;
+ return h+'</span>'}
+function note(n,side){const {it,g}=IDX[n],on=isOn(n),sq=side&&it.o;
  let h=`<div class="note${on?' on':''}" role="button" tabindex="0" data-q="${n}"><span class="n">${n}</span><span class="bd">`;
- if(!on)return h+`<span class="hd mute">點一下揭曉</span></span></div>`;
- h+=`<span class="hd"><span class="atag">答</span>${label(it,g)}</span>`;
+ if(!on)return h+`<span class="hd mute">點一下揭曉</span>${sq?qbox(it,false):''}</span></div>`;
+ h+=`<span class="hd"><span class="atag">答</span>${sq?`(${it.a})`:label(it,g)}</span>`;
+ if(sq)h+=qbox(it,true);
  if(it.r)h+=`<span class="ref">${it.r}</span>`;
  if(it.x)h+=`<span class="ex">${it.x}</span>`;
- if(it.g)h+=`<span class="gl">${it.o.map((o,i)=>`<span class="${L[i]===it.a?'ok':''}"><i>(${L[i]})</i>${o}<em>${it.g[i]}</em></span>`).join('')}</span>`;
+ if(it.g&&!sq)h+=`<span class="gl">${it.o.map((o,i)=>`<span class="${L[i]===it.a?'ok':''}"><i>(${L[i]})</i>${o}<em>${it.g[i]}</em></span>`).join('')}</span>`;
  if(it.alt)h+=`<span class="alt"><b>替換說法</b>${it.alt.map(a=>`<span>${a}</span>`).join('')}</span>`;
  return h+'</span></div>'}
 
@@ -244,7 +251,7 @@ function render(){buildIndex();header();const sec=curSec();
  <p class="foot">← → 鍵：收回／揭曉下一題　·　點空格、題號或右側卡片都能揭曉</p>`;
  refresh()}
 function refresh(){const sec=curSec();if(sec.key)return renderKey(sec);const g=sec.groups[curGi(sec)],nt=$('#notes'),st=nt.scrollTop;
- $('#paper').innerHTML=paper(g);nt.innerHTML=g.items.map(it=>note(it.n)).join('');nt.scrollTop=st;
+ $('#paper').innerHTML=paper(g,sec.side);nt.innerHTML=g.items.map(it=>note(it.n,sec.side)).join('');nt.scrollTop=st;
  const k=g.items.filter(it=>isOn(it.n)).length;$('#count').innerHTML=`已揭曉 <b>${k}</b> / ${g.items.length}`}
 function renderKey(sec){const e=exam();
  main.innerHTML=`<div class="prompt"><div class="eyebrow">${sec.title}</div>${sec.info}</div>

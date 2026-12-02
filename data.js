@@ -3,6 +3,7 @@
    {16}            → numbered blank for question 16 (tap to reveal)
    [[52|text]]     → evidence span, highlighted when question 52 is revealed ([[52 49|…]] for several)
    <i> <b> <u>     → as printed on the paper
+   Section field side:true → 選擇題的題幹與選項放在右側解析卡（綜合測驗、閱讀測驗），不放在文章下方
    Item fields: n 題號, s 題幹, o 選項, g 選項中譯, a 答案, f 填入文字(預設為正解選項), h 提示(字首字尾), x 解析, r 翻譯參考答案, alt 其他寫法 */
 window.EXAMS = [
 {
@@ -68,7 +69,7 @@ groups:[
 ]},
 
 /* ───────── 二、綜合測驗 ───────── */
-{id:"cloze", tab:"綜合測驗", range:"16–30", title:"二、綜合測驗", info:"第 16–30 題・每題 1 分・共 15 分",
+{id:"cloze", side:true, tab:"綜合測驗", range:"16–30", title:"二、綜合測驗", info:"第 16–30 題・每題 1 分・共 15 分",
 groups:[
 {label:"(A) 石虎", text:[
 "Leopard cats, Taiwan's last remaining native wild felines, face growing threats from habitat loss and human activities. In spite of their declining numbers, these adaptable predators can be {16} key guardians of local ecosystems. [[16|By preying on rodents, they naturally keep pest populations in check]], which helps protect crops and curb disease. However, because of their {17} to leopards, [[17|particularly their striking spotted fur, they are frequently mistaken for them]] and targeted by poachers. Worse yet, many are struck and killed by vehicles near highways that slice through their territory.",
@@ -177,7 +178,7 @@ text:[
 ]},
 
 /* ───────── 五、閱讀測驗 ───────── */
-{id:"read", tab:"閱讀測驗", range:"49–56", title:"五、閱讀測驗", info:"第 49–56 題・每題 2 分・共 16 分",
+{id:"read", side:true, tab:"閱讀測驗", range:"49–56", title:"五、閱讀測驗", info:"第 49–56 題・每題 2 分・共 16 分",
 groups:[
 {label:"49–52 南極探險", text:[
 "Defined by frozen shores, bitter winds, and endless winter nights, Antarctica has long stood as one of Earth's most isolated and captivating regions. For centuries, explorers were fascinated by this <u>enigmatic region</u>, yet its extreme climate discouraged them from entering its interior. By the turn of the 20th century, however, curiosity had developed into fierce ambition, [[49|giving rise to the Heroic Age of Antarctic Exploration, a period marked by daring expeditions and extraordinary human endurance]].",
