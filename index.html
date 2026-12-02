@@ -119,6 +119,12 @@ main{padding:22px max(3vw,16px) 60px;max-width:1360px;margin:0 auto}
 /* notes */
 .notes{display:flex;flex-direction:column;gap:8px;position:sticky;top:calc(var(--hh) + 14px);max-height:calc(100dvh - var(--hh) - 28px);overflow:auto;overscroll-behavior:contain;padding-right:3px}
 @media(max-width:900px){.notes{position:static;max-height:none;overflow:visible}}
+/* 文意選填、篇章結構：選項固定在右欄上方，卡片在下面捲動 */
+.sbank{position:sticky;top:0;z-index:2;background:var(--bg);padding-bottom:8px;font-size:calc(var(--fs) * .8);line-height:1.5}
+.sbank .bank{margin:0;font-size:1em;grid-template-columns:repeat(auto-fill,minmax(10em,1fr))}
+.sbank .bank.sent{grid-template-columns:minmax(0,1fr)}
+.pbank{display:none}
+@media(max-width:900px){.sbank{display:none}.pbank{display:block}}
 .note{display:flex;gap:10px;align-items:flex-start;border:1px solid var(--line);background:var(--paper);padding:10px 12px;font-size:15px;line-height:1.65;text-align:left}
 .note .row{display:flex;align-items:flex-start;gap:8px}
 .note .row .hd{flex:1}
@@ -222,9 +228,10 @@ function qHtml(it){const on=isOn(it.n);
  if(it.s)return `<div class="q${on?' on':''}"><p class="stem">${qn(it)}${fmt(it.s)}</p>${it.o?opts(it):''}</div>`;
  if(it.o)return `<div class="q${on?' on':''}"><div class="orow">${qn(it)}${opts(it)}</div></div>`;
  return ''}
+function bankHtml(g){const sent=g.bank[0][1].length>30;
+ return `<div class="bank${sent?' sent':''}">${g.bank.map(b=>{const u=g.items.find(it=>it.a===b[0]&&isOn(it.n));return `<span class="bk${u?' used':''}"><i>(${b[0]})</i><span class="w">${b[1]}</span>${u?`<em>${u.n}</em>`:''}</span>`}).join('')}</div>`}
 function paper(g,side){let h='';
- if(g.bank){const sent=g.bank[0][1].length>30;
-  h+=`<div class="bank${sent?' sent':''}">${g.bank.map(b=>{const u=g.items.find(it=>it.a===b[0]&&isOn(it.n));return `<span class="bk${u?' used':''}"><i>(${b[0]})</i><span class="w">${b[1]}</span>${u?`<em>${u.n}</em>`:''}</span>`}).join('')}</div>`}
+ if(g.bank)h+=side?`<div class="pbank">${bankHtml(g)}</div>`:bankHtml(g);
  if(g.text)h+=`<div class="txt">${g.text.map(p=>`<p>${fmt(p)}</p>`).join('')}</div>`;
  if(g.cards)h+=`<div class="cmts">${g.cards.map(c=>`<div class="cmt"><b><i>(${c[0]})</i> ${c[1]}</b><p>${fmt(c[2])}</p></div>`).join('')}</div>`;
  const qs=g.items.filter(it=>!(side&&it.o)).map(qHtml).join('');if(qs)h+=`<div class="qs">${qs}</div>`;
@@ -264,7 +271,7 @@ function render(){buildIndex();header();const sec=curSec();
  <p class="foot">← → 鍵：收回／揭曉下一題　·　點空格、題號或右側「答案」揭曉答案，「解析」看說明　·　點英文單字或片語顯示中文</p>`;
  refresh()}
 function refresh(){const sec=curSec();if(sec.key)return renderKey(sec);const g=sec.groups[curGi(sec)],nt=$('#notes'),st=nt.scrollTop;
- $('#paper').innerHTML=paper(g,sec.side);nt.innerHTML=g.items.map(it=>note(it.n,sec.side)).join('');nt.scrollTop=st;
+ $('#paper').innerHTML=paper(g,sec.side);nt.innerHTML=(sec.side&&g.bank?`<div class="sbank" aria-label="選項">${bankHtml(g)}</div>`:'')+g.items.map(it=>note(it.n,sec.side)).join('');nt.scrollTop=st;
  const k=g.items.filter(it=>isOn(it.n)).length;$('#count').innerHTML=`已揭曉 <b>${k}</b> / ${g.items.length}`}
 function renderKey(sec){const e=exam();
  main.innerHTML=`<div class="prompt"><div class="eyebrow">${sec.title}</div>${sec.info}</div>
@@ -277,7 +284,7 @@ const wide=()=>matchMedia('(min-width:901px)').matches;
 function flash(els){els.forEach(el=>{el.classList.remove('flash');void el.offsetWidth;el.classList.add('flash');setTimeout(()=>el.classList.remove('flash'),1400)})}
 function focusPair(n,from){
  const nt=$('#notes'),card=nt&&$(`.note[data-q="${n}"]`,nt);
- if(from!=='note'&&card&&wide()){const top=card.offsetTop-nt.offsetTop;if(top<nt.scrollTop||top+card.offsetHeight>nt.scrollTop+nt.clientHeight)nt.scrollTo({top:Math.max(0,top-40),behavior:'smooth'})}
+ if(from!=='note'&&card&&wide()){const top=card.offsetTop-nt.offsetTop;{const sb=$('.sbank',nt),off=sb?sb.offsetHeight:0;if(top-off<nt.scrollTop||top+card.offsetHeight>nt.scrollTop+nt.clientHeight)nt.scrollTo({top:Math.max(0,top-off-40),behavior:'smooth'})}}
  const tgt=[...$$(`#paper .blank[data-q="${n}"]`),...$$(`#paper .ev[data-ev~="${n}"]`)];
  if(!tgt.length){const q=$(`#paper .qn[data-q="${n}"]`);if(q)tgt.push(q.closest('.q'))}
  if(from==='note'&&tgt[0]){const r=tgt[0].getBoundingClientRect(),hh=$('#hdr').offsetHeight;if(r.top<hh||r.bottom>innerHeight)tgt[0].scrollIntoView({block:'center',behavior:'smooth'})}

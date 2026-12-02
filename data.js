@@ -3,7 +3,7 @@
    {16}            → numbered blank for question 16 (tap to reveal)
    [[52|text]]     → evidence span, highlighted when question 52 is revealed ([[52 49|…]] for several)
    <i> <b> <u>     → as printed on the paper
-   Section field side:true → 選擇題的題幹與選項放在右側解析卡（綜合測驗、閱讀測驗），不放在文章下方
+   Section field side:true → 選項放在右欄：選擇題的題幹與選項放進解析卡（綜合測驗、閱讀測驗）；bank 選項固定在右欄上方（文意選填、篇章結構）
    Item fields: n 題號, s 題幹, o 選項, g 選項中譯, a 答案, f 填入文字(預設為正解選項), h 提示(字首字尾), x 解析, r 翻譯參考答案, alt 其他寫法 */
 window.EXAMS = [
 {
@@ -123,7 +123,7 @@ groups:[
 ]},
 
 /* ───────── 三、文意選填 ───────── */
-{id:"fill", tab:"文意選填", range:"31–40", title:"三、文意選填", info:"第 31–40 題・每題 1 分・共 10 分",
+{id:"fill", side:true, tab:"文意選填", range:"31–40", title:"三、文意選填", info:"第 31–40 題・每題 1 分・共 10 分",
 groups:[
 {label:"真人版動畫電影",
 bank:[["A","appeal","v. 吸引"],["B","informed","adj. 消息靈通的"],["C","distinctively","adv. 獨特地"],["D","characteristics","n. 特徵"],["E","exclusively","adv. 完全；專門地"],["AB","short","adj. 不足的"],["AC","imaginary","adj. 想像的"],["AD","intended","adj. 為…設計的"],["AE","mutual","adj. 互相的"],["BC","chances","n. 可能性"]],
@@ -147,7 +147,7 @@ text:[
 ]},
 
 /* ───────── 四、篇章結構 ───────── */
-{id:"struct", tab:"篇章結構", range:"41–48", title:"四、篇章結構", info:"第 41–48 題・每題 2 分・共 16 分",
+{id:"struct", side:true, tab:"篇章結構", range:"41–48", title:"四、篇章結構", info:"第 41–48 題・每題 2 分・共 16 分",
 groups:[
 {label:"41–44 固態電池",
 bank:[["A","Furthermore, these batteries may exhibit greater longevity."],["B","Nevertheless, commercializing this technology remains a daunting challenge."],["C","To overcome these hurdles, industry experts are turning to solid-state batteries."],["D","Manufacturers prefer advanced coolants to lower the temperature of liquid electrolytes."],["E","In contrast, solid-state batteries replace these hazardous electrolytes with solid materials."]],
