@@ -6,11 +6,11 @@
 <meta name="theme-color" content="#efeee7">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
-<meta name="apple-mobile-web-app-title" content="段考講評">
+<meta name="apple-mobile-web-app-title" content="Exam Review">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon-192.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<title>段考講評</title>
+<title>Exam Review</title>
 <style>
 /* COLOUR / TYPE: Workbook 隨身讀 (Reading Lab editorial) — paper background, 1px ink hairlines,
    square corners, mono labels, orange accent #ff4a1c, green/red answer fills.
@@ -36,7 +36,7 @@ h1{margin:0;font-size:clamp(24px,3.2vw,36px);line-height:1;font-weight:800;lette
 .exams button{border:1px solid var(--line);background:transparent;border-radius:0;padding:8px 14px;min-height:44px;font:600 13px var(--sans);text-align:left;line-height:1.3}
 .exams button small{display:block;font:600 10px var(--mono);letter-spacing:.06em;opacity:.7}
 .exams button:hover{background:var(--hov)}
-.exams button[aria-pressed=true]{background:#efeee7;color:#111}
+.exams button[aria-pressed=true]{background:#efeee7;color:#111;border-color:var(--accent)}
 .tools{display:flex;flex:none}
 .tools button{border:0;border-left:1px solid var(--line);background:transparent;border-radius:0;min-width:60px;padding:0 16px;font:700 14px var(--mono);letter-spacing:.04em}
 .tools button:hover{background:var(--ink);color:var(--bg)}
@@ -239,7 +239,7 @@ function note(n,side){const {it,g}=IDX[n],on=isOn(n),sq=side&&it.o;
 function header(){const e=exam(),sec=curSec();
  $('#exams').innerHTML=EX.map((x,i)=>`<button data-e="${i}" aria-pressed="${x===e}">${x.name}<small>${x.sub}</small></button>`).join('');
  $('#tabs').innerHTML=e.secs.map(s=>`<button role="tab" data-t="${s.id}" aria-selected="${s===sec}">${s.tab}<small>${s.range}</small></button>`).join('');
- document.title=`段考講評・${e.name}`}
+ document.title="Exam Review"}
 function render(){buildIndex();header();const sec=curSec();
  if(sec.key)return renderKey(sec);
  const gi=curGi(sec),g=sec.groups[gi],all=allset().has(sec.id);
