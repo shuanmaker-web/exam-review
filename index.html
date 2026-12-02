@@ -119,14 +119,19 @@ main{padding:22px max(3vw,16px) 60px;max-width:1360px;margin:0 auto}
 /* notes */
 .notes{display:flex;flex-direction:column;gap:8px;position:sticky;top:calc(var(--hh) + 14px);max-height:calc(100dvh - var(--hh) - 28px);overflow:auto;overscroll-behavior:contain;padding-right:3px}
 @media(max-width:900px){.notes{position:static;max-height:none;overflow:visible}}
-.note{display:flex;gap:10px;align-items:flex-start;border:1px solid var(--line);background:var(--paper);padding:10px 12px;font-size:15px;line-height:1.65;cursor:pointer;text-align:left}
-.note:hover{background:var(--hov)}
-.note.on{background:var(--paper);cursor:default}
+.note{display:flex;gap:10px;align-items:flex-start;border:1px solid var(--line);background:var(--paper);padding:10px 12px;font-size:15px;line-height:1.65;text-align:left}
+.note .row{display:flex;align-items:flex-start;gap:8px}
+.note .row .hd{flex:1}
+.nbs{display:flex;flex:none;border:1px solid var(--line)}
+.nbs button{border:0;border-right:1px solid var(--line);background:var(--white);border-radius:0;padding:4px 12px;min-height:36px;font:700 14px var(--sans);letter-spacing:.04em}
+.nbs button:last-child{border-right:0}
+.nbs button:hover{background:var(--hov)}
+.nbs button[data-v=ans][aria-pressed=true]{background:var(--accent);color:#111}
+.nbs button[data-v=exp][aria-pressed=true]{background:var(--ink);color:var(--bg)}
 .note .bd{flex:1;display:flex;flex-direction:column;gap:6px}
 .note .n{flex:none;width:2.4em;height:2.2em;display:grid;place-items:center;border:1px solid var(--line);font:700 13px var(--mono);background:var(--white)}
 .note.on .n{background:var(--accent);color:#111}
 .note .hd{font-weight:700;font-size:16px;min-height:2.2em;display:flex;align-items:center;flex-wrap:wrap}
-.note .hd.mute{font:600 11px var(--mono);letter-spacing:.1em;color:var(--muted);text-transform:uppercase;font-weight:600}
 .atag{display:inline-block;background:var(--ink);color:var(--bg);font:600 10px var(--mono);letter-spacing:.06em;padding:1px 6px;margin-right:8px;vertical-align:2px}
 .note .hd em{font-style:normal;font-weight:500;color:var(--muted);font-size:14px;margin-left:6px}
 .note .ref{font-weight:600;border-left:3px solid var(--accent);background:var(--white);padding:6px 10px}
@@ -162,6 +167,10 @@ main{padding:22px max(3vw,16px) 60px;max-width:1360px;margin:0 auto}
 .kc.on span{color:var(--ink)}
 .kc.on{background:var(--paper)}
 .kgrid.wide .kc span{font-size:16px}
+.tip{position:fixed;z-index:50;max-width:min(320px,86vw);background:var(--ink);color:var(--bg);border-left:4px solid var(--accent);padding:6px 12px 7px;font:600 15px/1.45 var(--sans);pointer-events:none;opacity:0;transform:translateY(4px);transition:opacity .15s,transform .15s}
+.tip.on{opacity:1;transform:none}
+.tip b{display:block;font:600 11px var(--mono);letter-spacing:.04em;opacity:.75}
+::highlight(tt){background-color:#ff4a1c55}
 .foot{margin-top:28px;font:600 10.5px/1.9 var(--mono);letter-spacing:.05em;color:var(--muted);border-top:1px solid var(--line);padding-top:14px}
 </style>
 </head>
@@ -176,6 +185,7 @@ main{padding:22px max(3vw,16px) 60px;max-width:1360px;margin:0 auto}
 </header>
 <main id="main"></main>
 <script src="data.js"></script>
+<script src="gloss.js"></script>
 <script>
 (()=>{
 const EX=window.EXAMS, L=['A','B','C','D','E','AB'], LS='exam-review-v1';
@@ -184,11 +194,12 @@ P.ex??=0;P.tab??={};P.grp??={};P.fs??=20;
 if(P.dark===undefined)P.dark=matchMedia('(prefers-color-scheme: dark)').matches;
 const save=()=>{try{localStorage.setItem(LS,JSON.stringify(P))}catch(e){}};
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
-const main=$('#main'),R={},ALL={},STACK=[];let IDX={};
+const main=$('#main'),R={},ALL={},XS={},STACK=[];let IDX={};
 
 const exam=()=>EX[P.ex]||EX[0];
 const rset=()=>R[exam().id]||(R[exam().id]=new Set());
 const allset=()=>ALL[exam().id]||(ALL[exam().id]=new Set());
+const xset=()=>XS[exam().id]||(XS[exam().id]=new Set());
 const curSec=()=>{const e=exam();return e.secs.find(s=>s.id===P.tab[e.id])||e.secs[0]};
 const gkey=s=>exam().id+':'+s.id;
 const curGi=s=>{const i=P.grp[gkey(s)]||0;return s.groups&&s.groups[i]?i:0};
@@ -221,18 +232,20 @@ function paper(g,side){let h='';
 
 /* ---------- notes ---------- */
 const plain=t=>t.replace(/\[\[[\d ]+\|([\s\S]*?)\]\]/g,'$1');
-function qbox(it,on){let h='<span class="qb">';if(it.s)h+=`<span class="qt">${plain(it.s)}</span>`;
- h+=`<span class="gl">${it.o.map((o,i)=>`<span class="${on&&L[i]===it.a?'ok':''}"><i>(${L[i]})</i>${o}${on&&it.g?`<em>${it.g[i]}</em>`:''}</span>`).join('')}</span>`;
+function qbox(it,on,ex){let h='<span class="qb">';if(it.s)h+=`<span class="qt">${plain(it.s)}</span>`;
+ h+=`<span class="gl">${it.o.map((o,i)=>`<span class="${on&&L[i]===it.a?'ok':''}"><i>(${L[i]})</i>${o}${ex&&it.g?`<em>${it.g[i]}</em>`:''}</span>`).join('')}</span>`;
  return h+'</span>'}
-function note(n,side){const {it,g}=IDX[n],on=isOn(n),sq=side&&it.o;
- let h=`<div class="note${on?' on':''}" role="button" tabindex="0" data-q="${n}"><span class="n">${n}</span><span class="bd">`;
- if(!on)return h+`<span class="hd mute">點一下揭曉</span>${sq?qbox(it,false):''}</span></div>`;
- h+=`<span class="hd"><span class="atag">答</span>${sq?`(${it.a})`:label(it,g)}</span>`;
- if(sq)h+=qbox(it,true);
- if(it.r)h+=`<span class="ref">${it.r}</span>`;
- if(it.x)h+=`<span class="ex">${it.x}</span>`;
- if(it.g&&!sq)h+=`<span class="gl">${it.o.map((o,i)=>`<span class="${L[i]===it.a?'ok':''}"><i>(${L[i]})</i>${o}<em>${it.g[i]}</em></span>`).join('')}</span>`;
- if(it.alt)h+=`<span class="alt"><b>替換說法</b>${it.alt.map(a=>`<span>${a}</span>`).join('')}</span>`;
+/* 右側卡片：「答案」只顯示答案（文章同步標出證據句）；「解析」顯示說明、選項中譯、替換說法 */
+function note(n,side){const {it,g}=IDX[n],on=isOn(n),ex=on&&xset().has(n),sq=side&&it.o;
+ let h=`<div class="note${on?' on':''}" data-q="${n}"><span class="n">${n}</span><span class="bd"><span class="row"><span class="hd">`;
+ if(on)h+=`<span class="atag">答</span>${sq?`(${it.a})`:label(it,g)}`;
+ h+=`</span><span class="nbs"><button data-q="${n}" data-v="ans" aria-pressed="${on}">答案</button><button data-q="${n}" data-v="exp" aria-pressed="${ex}">解析</button></span></span>`;
+ if(sq)h+=qbox(it,on,ex);
+ if(on&&it.r)h+=`<span class="ref">${it.r}</span>`;
+ if(ex){
+  if(it.x)h+=`<span class="ex">${it.x}</span>`;
+  if(it.g&&!sq)h+=`<span class="gl">${it.o.map((o,i)=>`<span class="${L[i]===it.a?'ok':''}"><i>(${L[i]})</i>${o}<em>${it.g[i]}</em></span>`).join('')}</span>`;
+  if(it.alt)h+=`<span class="alt"><b>替換說法</b>${it.alt.map(a=>`<span>${a}</span>`).join('')}</span>`}
  return h+'</span></div>'}
 
 /* ---------- render ---------- */
@@ -248,7 +261,7 @@ function render(){buildIndex();header();const sec=curSec();
  <div class="seg"><button data-m="one" aria-pressed="${!all}">逐題揭曉</button><button data-m="all" aria-pressed="${all}">全部答案</button></div>
  <button class="tog" data-act="reset">重設</button><span class="count" id="count"></span></div>
  <div class="grid"><article class="paper" id="paper"></article><aside class="notes" id="notes" aria-label="解析"></aside></div>
- <p class="foot">← → 鍵：收回／揭曉下一題　·　點空格、題號或右側卡片都能揭曉</p>`;
+ <p class="foot">← → 鍵：收回／揭曉下一題　·　點空格、題號或右側「答案」揭曉答案，「解析」看說明　·　點英文單字或片語顯示中文</p>`;
  refresh()}
 function refresh(){const sec=curSec();if(sec.key)return renderKey(sec);const g=sec.groups[curGi(sec)],nt=$('#notes'),st=nt.scrollTop;
  $('#paper').innerHTML=paper(g,sec.side);nt.innerHTML=g.items.map(it=>note(it.n,sec.side)).join('');nt.scrollTop=st;
@@ -270,7 +283,7 @@ function focusPair(n,from){
  if(from==='note'&&tgt[0]){const r=tgt[0].getBoundingClientRect(),hh=$('#hdr').offsetHeight;if(r.top<hh||r.bottom>innerHeight)tgt[0].scrollIntoView({block:'center',behavior:'smooth'})}
  flash(from==='note'?tgt:card?[card]:[])}
 function reveal(n,from){if(!isOn(n)){rset().add(n);STACK.push(n);refresh()}focusPair(n,from)}
-function hide(n){rset().delete(n);refresh()}
+function hide(n){const sid=IDX[n].s.id;if(allset().has(sid)){allset().delete(sid);Object.values(IDX).forEach(x=>{if(x.s.id===sid)rset().add(x.it.n)})}rset().delete(n);xset().delete(n);refresh()}
 
 /* ---------- events ---------- */
 document.addEventListener('click',e=>{const t=e.target.closest('button,[role=button]');if(!t)return;
@@ -280,10 +293,12 @@ document.addEventListener('click',e=>{const t=e.target.closest('button,[role=but
  if(t.dataset.m){const s=curSec().id;t.dataset.m==='all'?allset().add(s):allset().delete(s);refresh();$$('[data-m]').forEach(b=>b.setAttribute('aria-pressed',b===t));return}
  if(t.dataset.k){const n=+t.dataset.k,sid=IDX[n].s.id;if(isOn(n)){if(allset().has(sid)){allset().delete(sid);Object.values(IDX).forEach(x=>{if(x.s.id===sid)rset().add(x.it.n)})}rset().delete(n)}else rset().add(n);renderKey(curSec());return}
  const a=t.dataset.act;
- if(a==='reset'){const sec=curSec(),g=sec.groups[curGi(sec)];allset().delete(sec.id);g.items.forEach(it=>rset().delete(it.n));render();return}
+ if(a==='reset'){const sec=curSec(),g=sec.groups[curGi(sec)];allset().delete(sec.id);g.items.forEach(it=>{rset().delete(it.n);xset().delete(it.n)});render();return}
  if(a==='showall'){Object.keys(IDX).forEach(n=>rset().add(+n));renderKey(curSec());return}
- if(a==='hideall'){rset().clear();allset().clear();STACK.length=0;renderKey(curSec());return}
- if(t.dataset.q){reveal(+t.dataset.q,t.classList.contains('note')?'note':'paper')}
+ if(a==='hideall'){rset().clear();allset().clear();xset().clear();STACK.length=0;renderKey(curSec());return}
+ if(t.dataset.v==='ans'){const n=+t.dataset.q;isOn(n)?hide(n):reveal(n,'note');return}
+ if(t.dataset.v==='exp'){const n=+t.dataset.q;if(xset().has(n)&&isOn(n)){xset().delete(n);refresh()}else{xset().add(n);isOn(n)?refresh():reveal(n,'note')}return}
+ if(t.dataset.q){reveal(+t.dataset.q,'paper')}
 });
 document.addEventListener('keydown',e=>{
  if((e.key==='Enter'||e.key===' ')&&e.target.matches('[role=button]')){e.preventDefault();e.target.click();return}
@@ -291,6 +306,47 @@ document.addEventListener('keydown',e=>{
  if(e.key==='ArrowRight'){const it=g.items.find(it=>!isOn(it.n));if(it){e.preventDefault();reveal(it.n,'key')}}
  if(e.key==='ArrowLeft'){for(let i=STACK.length-1;i>=0;i--){const n=STACK[i];if(rset().has(n)&&IDX[n].g===g){STACK.splice(i,1);e.preventDefault();hide(n);break}}}
 });
+/* ---------- 點字翻譯：點英文單字或片語，顯示中文 2 秒（詞庫在 gloss.js，離線可用） ---------- */
+const GL=new Map();(window.GLOSS||'').split('\n').forEach(l=>{const i=l.indexOf('|');if(i>0)GL.set(l.slice(0,i).trim().replace(/&amp;/g,'&'),l.slice(i+1).trim())});
+const WRE=/[A-Za-z][A-Za-z'’-]*[A-Za-z]|[A-Za-z]/g;
+const norm=w=>w.toLowerCase().replace(/’/g,"'").replace(/'s$/,'');
+function stem(w){if(GL.has(w))return w;const c=[];
+ if(/ies$/.test(w))c.push(w.slice(0,-3)+'y');if(/ied$/.test(w))c.push(w.slice(0,-3)+'y');
+ if(/es$/.test(w))c.push(w.slice(0,-2));if(/s$/.test(w))c.push(w.slice(0,-1));
+ if(/ed$/.test(w))c.push(w.slice(0,-2),w.slice(0,-1),w.slice(0,-3));
+ if(/ing$/.test(w))c.push(w.slice(0,-3),w.slice(0,-3)+'e',w.slice(0,-4));
+ if(/ly$/.test(w))c.push(w.slice(0,-2),w.slice(0,-3)+'y');
+ if(/er$/.test(w))c.push(w.slice(0,-2),w.slice(0,-1));if(/est$/.test(w))c.push(w.slice(0,-3),w.slice(0,-2));
+ return c.find(x=>GL.has(x))}
+const BLK='p,li,td,th,.stem,.op,.bk,.cmt,.qt,.gl>span,.ref,.ex,.alt span,.tans,.hd';
+function caretAt(x,y){if(document.caretPositionFromPoint){const p=document.caretPositionFromPoint(x,y);return p&&{node:p.offsetNode,off:p.offset}}
+ if(document.caretRangeFromPoint){const r=document.caretRangeFromPoint(x,y);return r&&{node:r.startContainer,off:r.startOffset}}}
+function nodeAt(blk,pos,end){const w=document.createTreeWalker(blk,NodeFilter.SHOW_TEXT);let n,acc=0,last=null;
+ while((n=w.nextNode())){const L2=n.data.length;if(pos<acc+L2||(end&&pos===acc+L2))return[n,pos-acc];acc+=L2;last=n}return last?[last,last.data.length]:null}
+const tip=document.createElement('div');tip.className='tip';tip.setAttribute('role','status');document.body.appendChild(tip);let tipT;
+function showTip(en,zh,rect){tip.innerHTML=`<b></b><span></span>`;tip.firstChild.textContent=en;tip.lastChild.textContent=zh;
+ tip.classList.add('on');const tw=tip.offsetWidth,th=tip.offsetHeight;
+ let x=Math.min(Math.max(8,rect.left+rect.width/2-tw/2),innerWidth-tw-8),y=rect.top-th-8;if(y<($('#hdr').getBoundingClientRect().bottom+4))y=rect.bottom+8;
+ tip.style.left=x+'px';tip.style.top=y+'px';
+ clearTimeout(tipT);tipT=setTimeout(()=>{tip.classList.remove('on');if(window.CSS&&CSS.highlights)CSS.highlights.delete('tt')},2000)}
+function translateAt(e){
+ const c=caretAt(e.clientX,e.clientY);if(!c||!c.node||c.node.nodeType!==3)return false;
+ const blk=c.node.parentElement.closest(BLK)||c.node.parentElement;if(!blk||!main.contains(blk))return false;
+ const pre=document.createRange();pre.setStart(blk,0);pre.setEnd(c.node,c.off);const pos=pre.toString().length;
+ const txt=blk.textContent,toks=[];let m;WRE.lastIndex=0;while((m=WRE.exec(txt)))toks.push({w:m[0],s:m.index,e:m.index+m[0].length});
+ let k=toks.findIndex(t=>pos>=t.s&&pos<t.e);if(k<0)k=toks.findIndex(t=>pos===t.e);if(k<0)return false;
+ const tk=toks[k];
+ let best=null;
+ for(let len=8;len>=2&&!best;len--)for(let a=Math.max(0,k-len+1);a<=k&&a+len<=toks.length;a++){
+  const seg=toks.slice(a,a+len);if(seg.some((t,i)=>i&&/[.,;:!?()"“”]/.test(txt.slice(seg[i-1].e,t.s))))continue;
+  const key=seg.map(t=>norm(t.w)).join(' ');if(GL.has(key)){best={s:seg[0].s,e:seg[len-1].e,zh:GL.get(key)};break}}
+ if(!best){const h=stem(norm(tk.w));if(!h)return false;best={s:tk.s,e:tk.e,zh:GL.get(h)}}
+ const a=nodeAt(blk,best.s),b=nodeAt(blk,best.e,true);if(!a||!b)return false;
+ const r=document.createRange();r.setStart(a[0],a[1]);r.setEnd(b[0],b[1]);
+ if(window.CSS&&CSS.highlights&&window.Highlight)CSS.highlights.set('tt',new Highlight(r));
+ showTip(txt.slice(best.s,best.e),best.zh,r.getBoundingClientRect());return true}
+main.addEventListener('click',e=>{if(e.target.closest('button,[role=button],a,input'))return;if(String(getSelection()).trim())return;translateAt(e)});
+addEventListener('scroll',()=>{if(tip.classList.contains('on')){tip.classList.remove('on');if(window.CSS&&CSS.highlights)CSS.highlights.delete('tt')}},{passive:true});
 function applyFs(){document.documentElement.style.setProperty('--fs',P.fs+'px')}
 $('#fsm').onclick=()=>{P.fs=Math.max(14,P.fs-1);applyFs();save()};
 $('#fsp').onclick=()=>{P.fs=Math.min(32,P.fs+1);applyFs();save()};
