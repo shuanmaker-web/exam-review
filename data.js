@@ -4,7 +4,7 @@
    [[52|text]]     → evidence span, highlighted when question 52 is revealed ([[52 49|…]] for several)
    <i> <b> <u>     → as printed on the paper
    Section field side:true → 選項放在右欄：選擇題的題幹與選項放進解析卡（綜合測驗、閱讀測驗）；bank 選項固定在右欄上方（文意選填、篇章結構）
-   Item fields: n 題號, s 題幹, o 選項, g 選項中譯, a 答案, f 填入文字(預設為正解選項), h 提示(字首字尾), x 解析, r 翻譯參考答案, alt 其他寫法 */
+   Item fields: n 題號, s 題幹, o 選項, g 選項中譯, a 答案, f 填入文字(預設為正解選項), h 提示(字首字尾), x 解析, r 翻譯參考答案, rs 其他可接受的完整譯文, alt 其他寫法 */
 window.EXAMS = [
 {
 id: "ss115-1-m2",
@@ -268,10 +268,12 @@ groups:[
 {label:"中譯英 71–72", note:"連貫式翻譯・每題 4 分", items:[
 {n:71, t:"tr", s:"心胸開放的人會擁抱不同觀點，而心胸狹窄的人則排斥相反意見。", f:"參考譯文", a:"譯",
  r:"Open-minded people embrace different viewpoints, while narrow-minded people reject opposing opinions.",
+ rs:["People who are open-minded embrace different points of view, while those who are narrow-minded reject opposing opinions.","Broad-minded people welcome diverse perspectives, whereas narrow-minded people refuse to accept contrary views.","Those with an open mind embrace different viewpoints, but those with a narrow mind reject opinions that differ from their own.","While open-minded people embrace different viewpoints, closed-minded people reject opposing ideas."],
  alt:["open-minded → broad-minded","embrace → welcome／accept","viewpoints → perspectives／points of view","while → whereas","narrow-minded → closed-minded","reject → refuse to accept","opposing opinions → contrary／conflicting views"],
  x:"兩個對比的句子用 <b>while／whereas</b> 連接，前面加逗號。「擁抱」直接用 embrace；「心胸開放的人」用 open-minded people，不需要寫成 people who have an open mind。"},
 {n:72, t:"tr", s:"前者會從別人的批評中學習，而後者卻把這些話當成人身攻擊。", f:"參考譯文", a:"譯",
  r:"The former learn from others' criticism, whereas the latter take these remarks as personal attacks.",
+ rs:["The former learn from the criticism of others, while the latter regard these remarks as personal attacks.","The former learn from others' criticism, but the latter see such comments as attacks on them personally.","The former learn lessons from others' criticism, whereas the latter view these comments as personal attacks.","Open-minded people learn from criticism, while narrow-minded people treat it as a personal attack."],
  alt:["learn from others' criticism → learn from criticism from others","take A as B → regard／see／view A as B","these remarks → such comments","whereas → but","personal attacks → attacks on them personally"],
  x:"<b>the former／the latter</b> 指上一句的兩種人（複數），動詞用 learn、take，不加 s。「把 A 當成 B」：<b>take／regard／see A as B</b>。這兩句要和 71 題連貫，人稱和時態要一致。"}
 ]}
