@@ -1,4 +1,4 @@
-const C='exam-review-v11';
+const C='exam-review-v12';
 const SHELL=['./','index.html','data.js','gloss.js','manifest.webmanifest','icon-192.png','icon-512.png','apple-touch-icon.png','e4-q37.jpg','e4-essay.jpg'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(C).then(c=>c.addAll(SHELL)));self.skipWaiting()});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==C).map(x=>caches.delete(x)))));self.clients.claim()});

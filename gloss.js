@@ -2593,4 +2593,89 @@ texture|紋理；口感
 double-edged|雙刃的；兩面的
 taken|進行；拿（take 過去分詞）
 himself|他自己
+ads|廣告（ad 複數）
+after-work|下班後的
+alert|警覺的（be alert to）
+being|正在…；作為
+box|盒子
+built|鍛鍊出；建造（build 過去式）
+cheat|欺騙
+chip|洋芋片（chips）
+considerably|相當地；大幅地
+couch|沙發
+data|資料
+personal data|個人資料
+decrease|減少
+disclose|揭露；洩露
+enjoy|享受
+evening|晚上
+exercise|運動
+eye-catching|引人注目的
+fact-check|查核事實
+fool|欺騙；愚弄
+fraud|詐騙；詐欺
+internet fraud|網路詐騙
+online fraud|網路詐騙
+fresh|新鮮的
+fresh air|新鮮空氣
+fun|有趣的；樂趣
+grew|變得（grow 過去式）
+gym|健身房
+go to the gym|上健身房
+half|一半
+healthy|健康的
+internet|網際網路
+invite|邀請
+jog|慢跑
+john|約翰（人名）
+junk|垃圾；廢物
+leaf|葉子
+leak|洩露
+leave|離開；留下
+leave behind|拋開；留下
+lift|舉起
+lifting weights|舉重
+lift weights|舉重
+lure|引誘
+mind|頭腦；心思
+clear my mind|讓頭腦清醒
+munch|大聲咀嚼（munch on）
+munching on|大口嚼著
+muscle|肌肉
+notice|注意到
+overweight|過重的
+picture|圖片
+pizza|披薩
+popcorn|爆米花
+potato|馬鈴薯
+relaxed|放鬆的
+relieve|減輕；紓解
+riverbank|河岸
+routine|例行公事；日常
+daily routine|日常作息
+scammer|詐騙者
+scatter|散落；撒
+sharply|大幅地；急遽地
+sign|徵兆；跡象
+red flags|警訊；危險信號
+sluggish|懶洋洋的；遲緩的
+slump|癱坐
+slumped|癱坐的（slump 過去分詞）
+sofa|沙發
+spent|度過；花費（spend 過去式）
+stare|盯著看（stare at）
+stress|壓力
+sunset|夕陽
+test|考試；測驗
+tv|電視
+watch|看；注意
+watch out for|小心；留意
+website|網站
+weight|重量；啞鈴
+physically fit|身體健康的
+give away|洩露；送出
+take advantage of|利用
+make use of|利用
+fall victim to|成為…的受害者
+be alert to|對…保持警覺
 `;
