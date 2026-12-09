@@ -115,6 +115,10 @@ main{padding:22px max(3vw,16px) 60px;max-width:1360px;margin:0 auto}
 .tans{display:none;margin:.5em 0 0;padding:.5em .8em;border-left:3px solid var(--accent);background:var(--white);font-weight:600}
 .tans.on{display:block}
 .q.tr .stem{font-size:1.02em}
+.qimg{display:block;width:100%;max-width:760px;height:auto;margin:.6em 0;border:1px solid var(--line);background:#fff}
+.note .qimg{margin:2px 0}
+.q.es .tans{font-weight:500;line-height:1.75}
+.q.es .tans p{margin:0 0 .6em}
 
 /* notes */
 .notes{display:flex;flex-direction:column;gap:8px;position:sticky;top:calc(var(--hh) + 14px);max-height:calc(100dvh - var(--hh) - 28px);overflow:auto;overscroll-behavior:contain;padding-right:3px}
@@ -135,7 +139,7 @@ main{padding:22px max(3vw,16px) 60px;max-width:1360px;margin:0 auto}
 .nbs button[data-v=ans][aria-pressed=true]{background:var(--accent);color:#111}
 .nbs button[data-v=exp][aria-pressed=true]{background:var(--ink);color:var(--bg)}
 .note .bd{flex:1;display:flex;flex-direction:column;gap:6px}
-.note .n{flex:none;width:2.4em;height:2.2em;display:grid;place-items:center;border:1px solid var(--line);font:700 13px var(--mono);background:var(--white)}
+.note .n{flex:none;min-width:2.4em;padding:0 3px;box-sizing:border-box;height:2.2em;display:grid;place-items:center;border:1px solid var(--line);font:700 13px var(--mono);background:var(--white)}
 .note.on .n{background:var(--accent);color:#111}
 .note .hd{font-weight:700;font-size:16px;min-height:2.2em;display:flex;align-items:center;flex-wrap:wrap}
 .atag{display:inline-block;background:var(--ink);color:var(--bg);font:600 10px var(--mono);letter-spacing:.06em;padding:1px 6px;margin-right:8px;vertical-align:2px}
@@ -213,21 +217,24 @@ const gkey=s=>exam().id+':'+s.id;
 const curGi=s=>{const i=P.grp[gkey(s)]||0;return s.groups&&s.groups[i]?i:0};
 function buildIndex(){IDX={};exam().secs.forEach(s=>(s.groups||[]).forEach((g,gi)=>g.items.forEach(it=>{IDX[it.n]={s,g,gi,it}})))}
 const isOn=n=>{const x=IDX[n];return !!x&&(rset().has(n)||allset().has(x.s.id))};
+const isA=(it,i)=>it.m?it.a.includes(L[i]):L[i]===it.a;
+const TX=it=>it.t==='tr'||it.t==='es';
 const bankOf=(g,a)=>g.bank&&g.bank.find(b=>b[0]===a);
-function fill(it,g){if(it.f)return it.f;if(it.o)return it.o[L.indexOf(it.a)];const b=bankOf(g,it.a);return b?b[1]:it.a}
-function label(it,g){if(it.t==='tr')return '參考譯文';if(it.o)return `(${it.a}) ${it.o[L.indexOf(it.a)]}`;const b=bankOf(g,it.a);if(b)return `(${it.a}) ${b[1]}${b[2]?`<em>${b[2]}</em>`:''}`;return it.f||it.a}
-function short(it,g){if(it.t==='tr')return '見譯文';if(it.o||g.bank)return it.a;return it.f||it.a}
+function fill(it,g){if(it.f)return it.f;if(it.m)return it.a.split('').map(x=>`(${x})`).join('');if(it.o)return it.o[L.indexOf(it.a)];const b=bankOf(g,it.a);return b?b[1]:it.a}
+function label(it,g){if(it.t==='tr')return '參考譯文';if(it.t==='es')return '範文';if(it.m)return fill(it,g);if(it.o)return `(${it.a}) ${it.o[L.indexOf(it.a)]}`;const b=bankOf(g,it.a);if(b)return `(${it.a}) ${b[1]}${b[2]?`<em>${b[2]}</em>`:''}`;return it.f||it.a}
+function short(it,g){if(it.t==='tr')return '見譯文';if(it.t==='es')return '見範文';if(it.o||g.bank)return it.a;return it.f||it.a}
 
 /* ---------- paper ---------- */
 function blank(n){const x=IDX[n];if(!x)return `{${n}}`;const on=isOn(n);
  return `<span class="blank${on?' on':''}" role="button" tabindex="0" data-q="${n}" aria-label="第 ${n} 題"><b>${n}</b><span class="fl">${on?fill(x.it,x.g):(x.it.h||'')}</span></span>`}
 const fmt=t=>t.replace(/\[\[([\d ]+)\|([\s\S]*?)\]\]/g,(m,k,s)=>`<span class="ev${k.split(' ').some(n=>isOn(+n))?' on':''}" data-ev="${k}">${s}</span>`).replace(/\{(\d+)\}/g,(m,n)=>blank(+n));
 function opts(it){const on=isOn(it.n),long=it.o.some(o=>o.length>26);
- return `<div class="opts${long?' long':it.o.length>4?' six':''}">${it.o.map((o,i)=>`<span class="op${on&&L[i]===it.a?' ok':''}"><i>(${L[i]})</i>${o}</span>`).join('')}</div>`}
-const qn=it=>`<span class="qn" role="button" tabindex="0" data-q="${it.n}">${it.qn||it.n}</span>`;
+ return `<div class="opts${long?' long':it.o.length>4?' six':''}">${it.o.map((o,i)=>`<span class="op${on&&isA(it,i)?' ok':''}"><i>(${L[i]})</i>${o}</span>`).join('')}</div>`}
+const qn=it=>`<span class="qn" role="button" tabindex="0" data-q="${it.n}">${it.qn||it.d||it.n}</span>`;
+const qimg=it=>it.img?`<img class="qimg" src="${it.img}" alt="${it.alt_img||''}" loading="lazy">`:'';
 function qHtml(it){const on=isOn(it.n);
- if(it.t==='tr')return `<div class="q tr${on?' on':''}"><p class="stem">${qn(it)}${it.s}</p><div class="tans${on?' on':''}">${it.r}</div></div>`;
- if(it.s)return `<div class="q${on?' on':''}"><p class="stem">${qn(it)}${fmt(it.s)}</p>${it.o?opts(it):''}</div>`;
+ if(TX(it))return `<div class="q tr${it.t==='es'?' es':''}${on?' on':''}"><p class="stem">${qn(it)}${it.s}</p>${qimg(it)}<div class="tans${on?' on':''}">${it.r}</div></div>`;
+ if(it.s)return `<div class="q${on?' on':''}"><p class="stem">${qn(it)}${fmt(it.s)}</p>${qimg(it)}${it.o?opts(it):''}</div>`;
  if(it.o)return `<div class="q${on?' on':''}"><div class="orow">${qn(it)}${opts(it)}</div></div>`;
  return ''}
 function bankHtml(g){const sent=g.bank[0][1].length>30;
@@ -241,12 +248,12 @@ function paper(g,side){let h='';
 
 /* ---------- notes ---------- */
 const plain=t=>t.replace(/\[\[[\d ]+\|([\s\S]*?)\]\]/g,'$1');
-function qbox(it,on,ex){let h='<span class="qb">';if(it.s)h+=`<span class="qt">${plain(it.s)}</span>`;
- h+=`<span class="gl">${it.o.map((o,i)=>`<span class="${on&&L[i]===it.a?'ok':''}"><i>(${L[i]})</i>${o}${ex&&it.g?`<em>${it.g[i]}</em>`:''}</span>`).join('')}</span>`;
+function qbox(it,on,ex){let h='<span class="qb">';if(it.s)h+=`<span class="qt">${plain(it.s)}</span>`;h+=qimg(it);
+ h+=`<span class="gl">${it.o.map((o,i)=>`<span class="${on&&isA(it,i)?'ok':''}"><i>(${L[i]})</i>${o}${ex&&it.g?`<em>${it.g[i]}</em>`:''}</span>`).join('')}</span>`;
  return h+'</span>'}
 /* 右側卡片：「答案」只顯示答案（文章同步標出證據句）；「解析」顯示說明、選項中譯、替換說法 */
 function note(n,side){const {it,g}=IDX[n],on=isOn(n),ex=on&&xset().has(n),sq=side&&it.o;
- let h=`<div class="note${on?' on':''}" data-q="${n}"><span class="n">${n}</span><span class="bd"><span class="row"><span class="hd">`;
+ let h=`<div class="note${on?' on':''}" data-q="${n}"><span class="n">${it.d||n}</span><span class="bd"><span class="row"><span class="hd">`;
  if(on)h+=`<span class="atag">答</span>${sq?`(${it.a})`:label(it,g)}`;
  h+=`</span><span class="nbs"><button data-q="${n}" data-v="ans" aria-pressed="${on}">答案</button><button data-q="${n}" data-v="exp" aria-pressed="${ex}">解析</button></span></span>`;
  if(sq)h+=qbox(it,on,ex);
@@ -254,7 +261,7 @@ function note(n,side){const {it,g}=IDX[n],on=isOn(n),ex=on&&xset().has(n),sq=sid
  if(on&&it.rs)h+=`<span class="alt refs"><b>其他可接受的譯法</b>${it.rs.map(r=>`<span>${r}</span>`).join('')}</span>`;
  if(ex){
   if(it.x)h+=`<span class="ex">${it.x}</span>`;
-  if(it.g&&!sq)h+=`<span class="gl">${it.o.map((o,i)=>`<span class="${L[i]===it.a?'ok':''}"><i>(${L[i]})</i>${o}<em>${it.g[i]}</em></span>`).join('')}</span>`;
+  if(it.g&&!sq)h+=`<span class="gl">${it.o.map((o,i)=>`<span class="${isA(it,i)?'ok':''}"><i>(${L[i]})</i>${o}<em>${it.g[i]}</em></span>`).join('')}</span>`;
   if(it.alt)h+=`<span class="alt"><b>替換說法</b>${it.alt.map(a=>`<span>${a}</span>`).join('')}</span>`}
  return h+'</span></div>'}
 
@@ -280,7 +287,7 @@ function renderKey(sec){const e=exam();
  main.innerHTML=`<div class="prompt"><div class="eyebrow">${sec.title}</div>${sec.info}</div>
  <div class="bar"><button class="tog" data-act="showall">全部顯示</button><button class="tog" data-act="hideall">全部隱藏</button></div>
  ${e.secs.filter(s=>!s.key).map(s=>{const its=s.groups.flatMap(g=>g.items.map(it=>[it,g]));const wide=its.some(([it,g])=>short(it,g).length>3);
-  return `<section class="ksec"><h3>${s.title}<small>${s.range}</small></h3><div class="kgrid${wide?' wide':''}">${its.map(([it,g])=>{const on=isOn(it.n);return `<button class="kc${on?' on':''}" data-k="${it.n}"><b>${it.n}</b><span>${on?short(it,g):'·'}</span></button>`}).join('')}</div></section>`}).join('')}`}
+  return `<section class="ksec"><h3>${s.title}<small>${s.range}</small></h3><div class="kgrid${wide?' wide':''}">${its.map(([it,g])=>{const on=isOn(it.n);return `<button class="kc${on?' on':''}" data-k="${it.n}"><b>${it.d||it.n}</b><span>${on?short(it,g):'·'}</span></button>`}).join('')}</div></section>`}).join('')}`}
 
 /* ---------- reveal ---------- */
 const wide=()=>matchMedia('(min-width:901px)').matches;

@@ -283,4 +283,232 @@ groups:[
 {id:"key", tab:"答案總表", range:"1–72", title:"答案總表", info:"點格子顯示答案，或用「全部顯示」", key:true}
 ]
 }
+,
+{
+id: "bbk115-e4",
+name: "北北基模考 E4",
+sub: "北北基 115 學年度學測聯合模擬考試・英文考科（115-E4）",
+secs: [
+
+/* ───────── 一、詞彙題 ───────── */
+{id:"voc", tab:"詞彙題", range:"1–10", title:"一、詞彙題", info:"第 1–10 題・每題 1 分・共 10 分",
+groups:[
+{label:"1–5", items:[
+{n:1, s:"David's bedroom is not air-conditioned, so he has to {1} the heat during hot summer days.",
+ o:["lighten","tolerate","recover","retain"], g:["減輕；照亮","忍受","恢復","保留"], a:"B",
+ x:"房間沒有冷氣，夏天只好「忍受」炎熱。<b>tolerate the heat／noise</b> 忍受高溫／噪音（n. tolerance, adj. tolerable）。"},
+{n:2, s:"The tired hiker {2} over wet rocks while climbing the mountain and was badly injured.",
+ o:["tripped","embarked","insisted","framed"], g:["絆倒","登上（船、飛機）；著手","堅持","陷害；裝框"], a:"A",
+ x:"在濕滑岩石上「絆倒」而受重傷。<b>trip over N</b> 被…絆倒。embark on 是「著手、開始」，insist on 是「堅持」，後面都不接 over。"},
+{n:3, s:"This new smartphone is {3} to the old one because it has many new features.",
+ o:["suitable","reliable","definite","superior"], g:["適合的","可靠的","明確的","較優秀的"], a:"D",
+ x:"關鍵是後面的 to the old one：<b>be superior to N</b> 優於…（不用 than）。反義 be inferior to。suitable 雖可接 for／to，但「適合舊手機」語意不通。"},
+{n:4, s:"Steve has been scolded by his teacher for over 20 minutes. {4}, she is unhappy with his repeated mistakes on the exam.",
+ o:["Obviously","Originally","Punctually","Individually"], g:["顯然地","原本；起初","準時地","個別地"], a:"A",
+ x:"被罵了二十多分鐘 → 老師「顯然」對他一再犯錯很不滿。前一句是證據，後一句是推論，用 <b>Obviously</b> 連接。"},
+{n:5, s:"The world-class museum has no other {5} in the world. There is nothing else like it.",
+ o:["disguise","inflation","parallel","hazard"], g:["偽裝","通貨膨脹","相匹敵者；相似之物","危險"], a:"C",
+ x:"There is nothing else like it 是同義改寫 → 世上沒有可「匹敵」的博物館。<b>have no parallel</b>＝be without parallel 無與倫比（adj. unparalleled）。"}
+]},
+{label:"6–10", items:[
+{n:6, s:"The company remained {6} to cyberattacks because its employees still reused weak passwords daily.",
+ o:["hesitant","peculiar","vulnerable","minimum"], g:["猶豫的","奇特的","易受傷害的","最低的"], a:"C",
+ x:"員工每天重複使用弱密碼 → 公司仍「容易受到」網路攻擊。<b>be vulnerable to N</b> 易受…傷害。"},
+{n:7, s:"To end the long argument, both friends made small {7} and finally reached a peaceful and happy agreement.",
+ o:["facilities","supplements","dimensions","concessions"], g:["設施","補充品","尺寸；面向","讓步"], a:"D",
+ x:"雙方各退一步才達成協議。<b>make concessions (to sb)</b> 做出讓步（v. concede）。"},
+{n:8, s:"You must {8} funds from your old account to your new one if you want to move your money.",
+ o:["evaluate","discard","stretch","transfer"], g:["評估","丟棄","伸展","轉移；轉帳"], a:"D",
+ x:"from A to B、move your money → <b>transfer A from B to C</b> 把…從 B 轉到 C，transfer funds 轉帳。"},
+{n:9, s:"Since Eric felt nervous carrying the wedding cake upstairs, his {9} movements almost caused the cake to drop.",
+ o:["intimate","clumsy","flexible","portable"], g:["親密的","笨拙的","靈活的","可攜帶的"], a:"B",
+ x:"緊張 → 動作「笨拙」→ 蛋糕差點掉下來。<b>clumsy movements</b>。flexible 是反義，與「差點掉」矛盾。"},
+{n:10, s:"After years of tireless research, scientists celebrated a major {10} in finding treatment for the rare but deadly disease.",
+ o:["breakthrough","competence","productivity","realization"], g:["突破","能力","生產力","實現；領悟"], a:"A",
+ x:"多年研究後慶祝重大「突破」。<b>a major breakthrough in N</b> 在…方面的重大突破。"}
+]}
+]},
+
+/* ───────── 二、綜合測驗 ───────── */
+{id:"cloze", side:true, tab:"綜合測驗", range:"11–20", title:"二、綜合測驗", info:"第 11–20 題・每題 1 分・共 10 分",
+groups:[
+{label:"11–15 AI", text:[
+"The rise of artificial intelligence (AI) has sparked heated debates about its potential to replace humans in various industries. While AI can [[11|work around the clock]] without {11}, humans bring creativity, empathy, and moral judgment to the table — qualities machines cannot fully replicate. For instance, in healthcare, AI excels at {12} [[12|diseases based on patterns]], but doctors' ability to connect with patients and provide emotional support remains unmatched. Similarly, in creative fields like writing or art, AI can {13} [[13|content in the blink of an eye]], but it often lacks the soul and originality that human creators put into their work. While AI may transform how tasks are performed, replacing humans entirely seems unlikely.",
+"On the flip side, some worry that the rapid development of AI is a double-edged sword. [[14|Automation]] has already led to {14} in industries like manufacturing and customer service, [[14|leaving many people feeling like they are walking on thin ice]]. [[15|However]], history shows that technological advancements also create {15}. [[15|The key lies in adapting to the changing landscape by embracing lifelong learning and developing skills that complement AI]] rather than compete with it. Instead of fearing the rise of machines, humans can focus on roles that require uniquely human traits."
+], items:[
+{n:11, o:["saving a penny","breaking a sweat","making a comeback","burning the midnight oil"], g:["省一分錢","流汗；費力","東山再起","熬夜（工作、讀書）"], a:"B",
+ x:"AI 可以全天候工作而「毫不費力、不會累」。<b>without breaking a sweat</b> 輕而易舉、毫不費力。burn the midnight oil 是熬夜，和 work around the clock 意思重疊，放在 without 後面語意不通。"},
+{n:12, o:["diagnosing","infecting","transmitting","evacuating"], g:["診斷","感染","傳播","撤離"], a:"A",
+ x:"醫療領域中 AI 擅長依據模式「診斷」疾病。<b>excel at V-ing</b> 擅長…，所以四個選項都是動名詞，要看語意：<b>diagnose diseases</b>。"},
+{n:13, o:["generate","exploit","intensify","magnify"], g:["產生","剝削；利用","加強","放大"], a:"A",
+ x:"AI 能在一眨眼間「產生」內容（寫作、藝術）。<b>generate content</b>，生成式 AI 就是 generative AI。"},
+{n:14, o:["labor shortage","job cuts","pay raise","power failure"], g:["勞力短缺","裁員","加薪","停電"], a:"B",
+ x:"自動化導致製造業、客服業「裁員」，讓很多人如履薄冰（walking on thin ice）。labor shortage 與自動化取代人力的方向相反。"},
+{n:15, o:["high cost","income inequality","brain drain","new opportunities"], g:["高成本","所得不均","人才外流","新機會"], a:"D",
+ x:"However 轉折：科技進步雖然淘汰工作，也會創造「新機會」；後句說要靠終身學習、培養與 AI 互補的技能來把握。"}
+]},
+{label:"16–20 挑西瓜", text:[
+"Selecting a ripe and tasty watermelon can sometimes feel like a wild goose chase. But, with some tips and tricks, you can hit the jackpot every time. First, find a watermelon with a {16}; [[16|irregularities might indicate poor growth affecting taste]]. A good watermelon should be heavy for its size, indicating it's full of water and juice, and not a dry disappointment.",
+"Next, {17} [[17|the watermelon's color and texture]]. The underside should have a creamy yellow spot, called a field spot, which shows it ripened naturally on the ground. If this spot is white or missing, the fruit {18} [[18|too early]]. The skin should appear dull; a shiny one could mean it's under-ripe.",
+"[[19|Give the watermelon a gentle tap with your knuckles.]] A ripe one will produce a deep, hollow {19}, while an unripe or overripe melon will [[19|sound dull]]. The surface should be firm and free from soft spots, cuts, or bruises. [[20|Look for a watermelon with a dull, rather than shiny, surface]] — a shiny {20} suggests it's not yet ripe.",
+"Lastly, check for sugar spots and webbing on the skin. These brown patches indicate sweetness and high sugar content, showing the watermelon has developed its flavor well. With these tips in hand, finding the perfect watermelon becomes a piece of cake."
+], items:[
+{n:16, o:["same taste","consistent shape","delicious texture","shiny skin"], g:["相同的味道","一致（勻稱）的形狀","美味的口感","有光澤的外皮"], a:"B",
+ x:"分號後面說「不規則（irregularities）可能代表生長不良」→ 要找形狀「勻稱」的西瓜。(D) shiny skin 在下一段說是還沒熟的徵兆。"},
+{n:17, o:["sample","describe","examine","outline"], g:["試吃；抽樣","描述","檢查","概述"], a:"C",
+ x:"挑西瓜的步驟：接著「檢查」顏色和紋理，後面就在說明底部黃斑、外皮光澤要怎麼看。<b>examine</b>。"},
+{n:18, o:["might have picked","might pick","might be picking","might have been picked"], g:["可能已經摘了（主動）","可能會摘","可能正在摘","可能太早被摘了（被動）"], a:"D",
+ x:"兩個判斷：① 西瓜是「被摘」→ 被動；② 對過去的推測 → <b>might have + p.p.</b>。合起來是 <b>might have been picked</b>。"},
+{n:19, o:["tone","stripe","flaw","button"], g:["聲音；音調","條紋","瑕疵","按鈕"], a:"A",
+ x:"用指節輕敲 → 熟的西瓜會發出低沉空洞的「聲音」，後面對照 will sound dull。<b>a deep, hollow tone</b>。"},
+{n:20, o:["confession","distinction","appearance","experiment"], g:["自白","區別；殊榮","外觀","實驗"], a:"C",
+ x:"前面說要找表面霧面、不發亮的西瓜 → 「外觀」發亮表示還沒熟。<b>a shiny appearance</b>。"}
+]}
+]},
+
+/* ───────── 三、文意選填 ───────── */
+{id:"fill", side:true, tab:"文意選填", range:"21–30", title:"三、文意選填", info:"第 21–30 題・每題 1 分・共 10 分",
+groups:[
+{label:"南極藍鯨",
+bank:[["A","sound","n. 聲音"],["B","travel","v. 移動；旅行"],["C","swallowing","V-ing 吞下"],["D","consume","v. 吃；消耗"],["E","inhabit","v. 居住於"],["F","referred to","p.p. 被稱為"],["G","feeding","V-ing 進食"],["H","endangered","adj. 瀕臨絕種的"],["I","hunted","p.p. 獵捕"],["J","aim to","v. 旨在"]],
+text:[
+"The Antarctic blue whale, a subspecies of the blue whale, is one of the largest animals ever to have lived on Earth. As their name indicates, Antarctic blue whales primarily {21} [[21|the waters of the Southern Hemisphere]], particularly around Antarctica. They are often found in the Southern Ocean, {22} [[22|in the rich, krill-filled waters]] near the edge of the Antarctic ice pack. They are [[23|specialized feeders]] that primarily {23} krill, which are tiny, shrimp-like crustaceans. As filter feeders, they use baleen plates in their mouths to strain vast amounts of water, [[24|filtering out]] and {24} the krill.",
+"Antarctic blue whales are known to undertake [[25|long-distance migrations]] between their feeding and breeding grounds. They {25} to the Antarctic waters to feed during the austral summer and may migrate to warmer, lower-latitude waters for breeding and calving during the austral winter. Antarctic blue whales were heavily {26} during the 20th century, [[26|particularly during the era of commercial whaling]]. As a result, their populations were severely reduced, and they are currently listed as {27} [[27|on the IUCN Red List]]. Conservation efforts, including international bans on whaling and protected areas, {28} support the recovery of these magnificent creatures.",
+"Like other whales, Antarctic blue whales use {29} for communication, navigation, and locating prey. They produce [[29|low-frequency vocalizations]], often {30} [[30|as “songs,”]] which can travel long distances underwater. These vocalizations play a role in social interactions and may also help individuals locate potential mates."
+], items:[
+{n:21, a:"E", x:"主詞 whales 後面要原形動詞，受詞是 the waters → <b>inhabit N</b> 居住於（及物動詞，不加 in）。"},
+{n:22, a:"G", x:"逗號後接分詞構句補充說明：牠們在南冰洋「覓食」於富含磷蝦的水域。<b>feeding in…</b>。"},
+{n:23, a:"D", x:"specialized feeders that primarily ___ krill：關係子句缺動詞，先行詞 feeders 為複數 → 原形 <b>consume</b>（吃）。"},
+{n:24, a:"C", x:"and 前後對等：filtering out and <b>swallowing</b> the krill（濾出磷蝦並吞下）。"},
+{n:25, a:"B", x:"前句講長距離遷徙 → 牠們「移動」到南極水域覓食。<b>travel to N</b>。後面 may migrate 是同一個概念。"},
+{n:26, a:"I", x:"were heavily ___ → 被動語態要過去分詞；20 世紀商業捕鯨時期被大量「獵捕」→ <b>hunted</b>，下一句族群銳減是結果。"},
+{n:27, a:"H", x:"<b>be listed as endangered</b> 被列為瀕危，IUCN 紅色名錄就是瀕危物種名單。"},
+{n:28, a:"J", x:"主詞 efforts，後面還有原形動詞 support → 需要「動詞＋to」：保育措施「旨在」支持復育。<b>aim to V</b>。"},
+{n:29, a:"A", x:"use ___ for communication, navigation… → 名詞；下一句 low-frequency vocalizations（低頻發聲）是說明 → <b>sound</b>（聲音）。"},
+{n:30, a:"F", x:"vocalizations, often ___ as “songs” → 省略關係代名詞的被動分詞片語：<b>(which are) referred to as</b> 被稱為。"}
+]}
+]},
+
+/* ───────── 四、篇章結構 ───────── */
+{id:"struct", side:true, tab:"篇章結構", range:"31–34", title:"四、篇章結構", info:"第 31–34 題・每題 2 分・共 8 分",
+groups:[
+{label:"31–34 芮氏規模",
+bank:[["A","A magnitude 2 or 3 earthquake might barely cause a ripple."],["B","That is, a magnitude 6 earthquake packs a punch ten times more potent than a magnitude 5 quake."],["C","It's a tool that helps us quantify the strength of these earth-shattering events."],["D","It is impossible to avoid injuries entirely during a major seismic event."],["E","While the Richter scale has become a household name, it's not the only game in town."]],
+text:[
+"When the ground beneath our feet starts to shake and tremble, we know that Mother Nature is throwing a tantrum. Earthquakes, those sudden and often violent movements of the Earth's crust, are nature's way of letting off steam. But how do we measure the intensity of these seismic outbursts? Enter the Richter scale, a game-changer in the world of seismology.",
+"Developed in 1935 by Charles F. Richter, an American seismologist, the Richter scale is [[31|a logarithmic scale that measures the magnitude of earthquakes]]. {31} [[31|Thus, it gives us a better understanding of their potential for destruction.]]",
+"Here's the kicker: the Richter scale is a relative scale, meaning that [[32|each whole number increase represents a tenfold increase in the amplitude of the seismic waves]]. {32} [[32|It's like comparing a gentle breeze to a full-blown hurricane]] — the difference is night and day.",
+"But the Richter scale isn't just about numbers; it's also about the impact on our lives. {33} [[33|However, when the needle starts creeping towards 7 or higher, it's an entirely different matter.]] These high-magnitude quakes can bring cities to their knees, toppling buildings and infrastructure like a house of cards.",
+"{34} [[34|Modern seismologists also rely on other scales]], like the Moment Magnitude Scale, which takes into account the actual size of the fault rupture and the amount of energy released. But the Richter scale remains a cornerstone in our understanding of these earth-shaking events, helping us stay one step ahead of nature's most powerful tantrums."
+], items:[
+{n:31, a:"C", x:"前句說芮氏規模用來測量地震規模 → (C) 進一步說它是「量化」地震強度的工具；後句 <b>Thus</b>…their potential for destruction 的 their 回指 (C) 的 these earth-shattering events。"},
+{n:32, a:"B", x:"前句說每增加 1 級振幅就增加 10 倍 → (C) 用 <b>That is</b>（也就是說）舉例：6 級比 5 級強 10 倍；後句再用微風和颶風比喻。"},
+{n:33, a:"A", x:"本段講對生活的影響；後句 <b>However</b>…7 級以上就完全不同 → 前面要先講小地震影響很小：2、3 級地震幾乎「連漣漪都激不起」。"},
+{n:34, a:"E", x:"段首要引出「其他規模」：(E) 芮氏規模雖然家喻戶曉，但不是唯一的選擇（not the only game in town）→ 後句 Modern seismologists <b>also</b> rely on other scales。(D) 避免受傷文中沒有談到，是干擾選項。"}
+]}
+]},
+
+/* ───────── 五、閱讀測驗 ───────── */
+{id:"read", side:true, tab:"閱讀測驗", range:"35–46", title:"五、閱讀測驗", info:"第 35–46 題・每題 2 分・共 24 分",
+groups:[
+{label:"35–38 Amish", text:[
+"The Amish culture in North America is a distinctive and well-known community that [[35 38|traces its roots back to the Anabaptist movement of the 16th century]]. The Amish, primarily concentrated in rural areas of the United States and Canada, are known for their commitment to [[37|simple living, traditional practices]], and strong sense of community.",
+"[[35 38|The Amish emerged as a distinct group in Europe]] during the Protestant Reformation, particularly in Switzerland and Alsace. Persecuted for their beliefs, many Amish migrated to North America in the 18th and 19th centuries, seeking religious freedom and isolation from the secular world.",
+"Central to Amish life is a deep commitment to the Christian faith, emphasizing humility, pacifism, and community. They adhere strictly to the teachings of the Bible and the Ordnung, a set of unwritten rules governing behavior, dress, and daily life. Practices such as adult baptism, foot washing, and promoting submission to God's will, are integral to their religious observance.",
+"The Amish prioritize simplicity and [[37 38|reject many modern conveniences]] to maintain a focus on community and faith. This includes [[37|abandoning electricity, automobiles, and telephones in favor of horse-drawn carriages, manual tools, and gas-powered appliances]]. [[38|The absence of certain technologies is not a rejection of progress but a deliberate choice to preserve a way of life centered on family, community, and spiritual values.]]",
+"Amish communities, known as “church districts,” are tightly-knit, with close ties based on shared beliefs, traditions, and mutual support. Decision-making is often communal, with church leaders, known as bishops, ministers, and deacons, guiding the community's spiritual and practical affairs. Social events, such as weddings, barn raisings, and Sunday gatherings, strengthen bonds and foster a sense of belonging.",
+"Amish children typically attend [[36|one-room schoolhouses run by the community, focusing on basic education and practical skills]]. [[36|Higher education beyond the eighth grade is generally discouraged, as it may lead to worldly influences contrary to Amish beliefs.]] Work is viewed as a form of worship, with most Amish engaged in [[37|farming]], craftsmanship, or other trades that support their self-sufficient lifestyle.",
+"[[35|The Amish culture in North America is a testament to the enduring values of faith, community, and simplicity.]] Despite the challenges of modernity and external pressures, the Amish continue to uphold their traditions, [[38|preserving a way of life]] that resonates with principles of humility, mutual support, and devotion to God."
+], items:[
+{n:35, s:"What is the passage mainly about?", o:["To encourage people to live a simple life.","To describe how the European Protestants became the Amish.","To introduce the history and culture of the Amish.","To explain how the Amish follow the teachings of the Bible."], g:["鼓勵人們過簡樸生活。","描述歐洲新教徒如何成為 Amish。","介紹 Amish 的歷史與文化。","說明 Amish 如何遵循聖經教導。"], a:"C",
+ x:"全文先講起源與遷徙（歷史），再講信仰、生活方式、社群、教育（文化），最後總結 → (C)。(B)(D) 都只是其中一段的細節；(A) 文章是介紹，沒有在「勸」讀者。"},
+{n:36, s:"Which of the following is <b>NOT</b> true about the Amish education?", o:["The Amish emphasize practical skills in everyday life.","The Amish associate education with their religious beliefs.","The Amish attend school run by the community.","The Amish want their children to pursue higher education."], g:["重視日常生活的實用技能。","把教育和宗教信仰連在一起。","上社區經營的學校。","希望孩子追求高等教育。"], a:"D",
+ x:"第六段：八年級以上的高等教育 generally <b>discouraged</b>（不被鼓勵），因為可能帶來違背信仰的世俗影響 → (D) 錯。(B) 正確：限制教育的理由就是宗教信仰。"},
+{n:37, s:"Which of the following best describes the lifestyle of the Amish?", img:"e4-q37.jpg", alt_img:"四張圖：(A) 農舍旁停著汽車 (B) 馬車與人力耕作的農村 (C) 城市工地與起重機 (D) 帳篷營地與營火", o:["農村住宅，但門口停著汽車","馬車、人力耕作的農村","城市建築工地、起重機","帳篷營地、圍著營火"], g:["有汽車 → 不符","馬車、手工具、農耕 → 符合","都市、機械 → 不符","這是另一種原住民文化 → 不符"], a:"B",
+ x:"Amish 放棄電、汽車、電話，改用 <b>horse-drawn carriages</b>（馬車）和 <b>manual tools</b>（手工具），多數務農 → (B)。(A) 雖是農村，但有汽車。"},
+{n:38, s:"What can we learn about the Amish from the passage?", o:["The origins of the Amish can be traced back to North America in the 16th century.","The Amish value both a simple lifestyle and modern technology.","The Amish reject social progress and have a strong sense of individualism.","The Amish try hard to preserve their family values and spiritual way of life."], g:["Amish 起源可追溯到 16 世紀的北美。","Amish 同時重視簡樸生活與現代科技。","Amish 拒絕社會進步，個人主義強烈。","Amish 努力保存家庭價值與心靈生活方式。"], a:"D",
+ x:"第四段：不用某些科技 not a rejection of progress，而是為了 <b>preserve a way of life centered on family, community, and spiritual values</b> → (D)。(A) 起源於歐洲，18–19 世紀才移民北美；(B) 他們拒絕許多現代便利；(C) 不是拒絕進步，而且重視的是社群而非個人主義。"}
+]},
+{label:"39–42 選教宗", text:[
+"The Pope is chosen through a process known as a papal conclave. [[42|When the Pope dies or resigns (as happened with Pope Benedict XVI in 2013)]], the process to elect a new Pope begins. Before the conclave begins, there is a period of mourning and preparation. [[40|Cardinals from around the world gather in Vatican City for a series of meetings known as General Congregations. These meetings allow the cardinals to discuss the needs of the Church and to get to know each other better.]] After that, the conclave officially begins with a Mass called the [[42|“Pro Eligendo Romano Pontifice” (For the Election of the Roman Pontiff)]]. The cardinals then enter the Sistine Chapel, where the conclave takes place. [[40|The cardinals are isolated in the Sistine Chapel until a new Pope is elected.]] They reside in a nearby residence called the Domus Sanctae Marthae. During this time, they vote once in the morning and once in the afternoon [[42|(with the exception of the first day, when only one vote is taken)]].",
+"To be elected Pope, a candidate must receive a two-thirds majority of the votes. After each vote, the ballots are burned. Chemicals are added to the ballots to produce either black smoke (indicating no result) or [[39|white smoke (indicating the election of a Pope)]]. Once a Pope is elected, the senior cardinal deacon announces “Habemus Papam!” (“We have a Pope!”). The newly elected Pope is asked if he accepts the election. If he does, he chooses a papal name [[42|(though he is not obligated to)]]. Once he accepts, he is dressed in the white papal vestments and receives the homage of the cardinals. The new Pope then appears on the central balcony of St. Peter's Basilica to give his first blessing as Pope and to introduce himself to the world. While the conclave has evolved over time, its strict secrecy ultimately serves a timeless purpose: [[41|allowing the cardinals to vote free from external pressures]] to choose a spiritual leader for the global church."
+], items:[
+{n:39, s:"When do people know that a new Pope has been elected?", o:["The cardinals gather for General Congregations.","White smoke rises from the burning ballots.","The papal conclave begins with a Mass.","A Mass is celebrated before the cardinals enter the Sistine Chapel."], g:["樞機主教聚集參加大會時。","燒選票冒出白煙時。","教宗選舉以彌撒開始時。","樞機主教進入西斯汀禮拜堂前舉行彌撒時。"], a:"B",
+ x:"選票燒掉時加化學物質：黑煙＝沒有結果，<b>白煙＝選出教宗</b>。(A)(C)(D) 都是選舉開始前的流程。"},
+{n:40, s:"Which of the following is <b>NOT</b> mentioned about General Congregations according to the passage?", o:["The cardinals stay in the Sistine Chapel during the General Congregations.","These general meetings are held in Vatican City.","The cardinals know more about each other at these meetings.","The cardinals discuss matters about the Church in there."], g:["大會期間樞機主教待在西斯汀禮拜堂。","大會在梵蒂岡舉行。","樞機主教在會中更認識彼此。","樞機主教在會中討論教會事務。"], a:"A",
+ x:"被隔離在西斯汀禮拜堂是 <b>conclave（選舉）</b> 開始之後的事，不是 General Congregations 期間 → (A) 未提及。(B)(C)(D) 都在第一段的大會描述中。"},
+{n:41, s:"Why is the conclave conducted in secret according to the passage?", o:["To help the cardinals to form General Congregations.","To prevent outside interference from others.","To ensure that the new Pope is a cardinal.","To make sure the ballots are burned correctly."], g:["幫助樞機主教組成大會。","防止外界干擾。","確保新教宗是樞機主教。","確保選票正確燒毀。"], a:"B",
+ x:"最後一句：嚴格保密是為了讓樞機主教 <b>vote free from external pressures</b>（不受外界壓力投票）＝ prevent outside interference。"},
+{n:42, s:"Which of the following is <b>TRUE</b> about the Pope according to the passage?", o:["The newly elected Pope is required to choose a papal name.","A new Pope should be elected only after the former one is dead.","The vote of the Pope always takes place twice every day.","The “Pro Eligendo Romano Pontifice” is mainly for electing the Pope."], g:["新教宗必須選一個教宗名號。","前任教宗過世後才能選新教宗。","每天一定投票兩次。","Pro Eligendo Romano Pontifice 彌撒是為了選出教宗。"], a:"D",
+ x:"這場彌撒的名稱意思就是 <b>For the Election of the Roman Pontiff</b>（為選舉羅馬教宗）→ (D)。(A) though he is not obligated to；(B) 教宗辭職也會選新教宗（本篤十六世）；(C) 第一天只投一次，always 錯。"}
+]},
+{label:"43–46 豬心移植", text:[
+"In the realm of medical science, the boundaries of possibility are constantly shifting. One such frontier is the transplantation of organs from animals to humans, known as xenotransplantation. [[43|Among the most promising developments in this field is the transplantation of pig hearts into human bodies.]]",
+"Xenotransplantation offers a potential solution to [[45|the critical shortage of human organs available for transplantation. With millions of patients worldwide awaiting life-saving organ transplants]], the ability to utilize organs from other species could alleviate <b>this burden</b> and save countless lives.",
+"Pig hearts are particularly attractive candidates for transplantation due to their anatomical and physiological similarities to human hearts. Pigs, like humans, are mammals, and [[46|their hearts have similar sizes and structures]]. Additionally, [[46|advancements in genetic engineering have enabled scientists to modify pig organs to be more compatible with the human immune system, reducing the risk of rejection]].",
+"The process of pig-to-human heart transplantation involves several complex steps. First, [[46|a suitable donor pig is selected, typically one that has been genetically modified to minimize the risk of immune rejection]]. The heart is then harvested and carefully preserved for transplantation. Prior to the surgery, the recipient undergoes rigorous screening and preparation to ensure compatibility and minimize the risk of complications.",
+"The transplantation surgery itself is a highly intricate procedure performed by a skilled surgical team. The pig heart is implanted into the recipient's chest cavity, replacing their damaged or failing heart. Careful attention is paid to ensure proper vascular connections and [[46|minimize the risk of bleeding or infection]].",
+"While the concept of pig-to-human heart transplantation shows great promise, significant challenges remain. One of the primary concerns is [[44|the risk of cross-species transmission of viruses or other pathogens, known as xenozoonosis]]. Efforts to address this risk include thorough screening of donor pigs and ongoing research into developing methods to prevent viral transmission."
+], items:[
+{n:43, s:"What is the best title for the passage?", o:["Human Transplantation: A High Risk Surgery","Pig Hearts: They Are Like Humans'","A Leap in Transplantation: From Pigs to Humans","Complex Transplantation: Pigs become Humans"], g:["人體移植：高風險手術","豬心：和人心很像","移植的一大躍進：從豬到人","複雜的移植：豬變成人"], a:"C",
+ x:"全文談異種移植中最有前景的豬心移植：優點、流程、挑戰 → (C)。(A) 主題不是人對人的移植；(B) 相似性只是第三段；(D) 豬變成人，語意錯誤。"},
+{n:44, s:"Why is xenozoonosis a major concern?", o:["There is not enough scientific evidence to prove it safe.","There is a shortage of organ donors, and surgery is still risky.","Humans might have cross-species infection after transplant.","Bleeding or other complications still can't be prevented during surgery."], g:["沒有足夠科學證據證明安全。","器官捐贈者不足，手術仍有風險。","人類移植後可能發生跨物種感染。","手術中仍無法防止出血或其他併發症。"], a:"C",
+ x:"最後一段定義：xenozoonosis ＝ <b>cross-species transmission of viruses or other pathogens</b>（病毒或病原體跨物種傳染）→ (C)。"},
+{n:45, s:"What does “this burden” in paragraph 2 refer to?", o:["The high risks involved in organ transplantation.","The large number of patients waiting for organ transplants.","The life-threatening nature of organ failure.","Patients' preference for receiving human hearts."], g:["器官移植的高風險。","大量等待器官移植的病人。","器官衰竭危及生命的本質。","病人偏好接受人類心臟。"], a:"B",
+ x:"前文：人類器官嚴重短缺、全球有數百萬病人在 <b>awaiting</b>（等待）移植 → 異種器官可以減輕「這個負擔」＝等待移植的大量病人。"},
+{n:46, s:"Which of the following is <b>NOT</b> true according to the passage?", o:["Pig hearts are inexpensive and similar in size to human hearts.","Genetically modified pig hearts are less likely to be rejected by the human body.","Donor pigs are carefully selected to reduce immune-related problems.","During transplantation, there is a risk of bleeding and complications."], g:["豬心便宜，而且大小與人心相似。","基因改造的豬心較不會被人體排斥。","捐贈豬經過仔細挑選，以減少免疫問題。","移植時有出血與併發症的風險。"], a:"A",
+ x:"文中只說大小、結構相似，<b>沒有提到價格便宜</b> → (A) 不正確。這種「一半對、一半沒提到」的選項要整句檢查。"}
+]}
+]},
+
+/* ───────── 第貳部分：混合題 ───────── */
+{id:"mix", tab:"混合題", range:"47–50", title:"第貳部分：混合題", info:"第 47–50 題・共 10 分（47–48 填空 4 分、49 簡答 2 分、50 多選 4 分）",
+groups:[
+{label:"47–50 安靜的力量", text:[
+"In a world filled with constant notifications, conversations, and background noise, silence has become surprisingly difficult to find. Many people consider silence an empty space that should be filled with music, podcasts, or social media. Yet researchers have increasingly suggested that periods of quiet may play an important role in maintaining mental well-being and improving our ability to think.",
+"One possible explanation is that the brain needs opportunities to recover from the continuous processing of information. When people are exposed to a steady stream of sounds and messages, [[50|their attention must repeatedly shift from one stimulus to another. Even when these distractions seem harmless, they can slowly drain the mental energy]] and [[47|exhaust the resources required for concentration]]. A quiet environment, by contrast, may help the brain filter out competing signals that interfere with sustained attention.",
+"Silence may also encourage a different kind of thinking. When external stimulation is reduced, people have more opportunities to [[48|reflect on their experiences]], organize their thoughts, and examine problems from different perspectives. This may explain why some people unexpectedly arrive at creative ideas while walking alone or sitting quietly rather than actively searching for a solution. In such moments, [[49 50|unconscious mental processes may come into play, allowing connections that are difficult to make during intense concentration to emerge naturally]].",
+"However, this does not mean that silence is always beneficial. For some individuals, complete quiet can make them more aware of unpleasant thoughts or feelings. [[50|Others may find moderate background noise more comfortable and productive.]] The value of silence, therefore, depends partly on the individual and the situation.",
+"[[50|The important point is not that people should eliminate noise from their lives.]] Rather, they may benefit from deliberately creating short periods in which they are not required to respond to anything. In a society that increasingly rewards constant connection, choosing not to be constantly stimulated may itself be a form of mental rest."
+],
+items:[
+{n:47, qn:"47–48", s:"請從文中選出兩個非 be 動詞的不同單詞，視語法需要做適當的字形變化，填入空格，使句子語意完整、語法正確且符合全文文意。（填充題，4 分）<br>The passage points out that constantly dealing with information or other forms of stimulation may gradually cause mental {47}, while quiet moments can provide opportunities for deeper {48} and clearer thinking.", f:"exhaustion", a:"exhaustion",
+ x:"第二段：不斷切換注意力會 drain the mental energy and <b>exhaust</b> the resources → 動詞 exhaust 改成名詞 <b>exhaustion</b>（mental exhaustion 心理疲勞）。cause 後面要名詞，寫 exhaust 會被扣分。"},
+{n:48, f:"reflection", a:"reflection",
+ x:"第三段：安靜時人們有更多機會 <b>reflect</b> on their experiences → deeper 後面要名詞 <b>reflection</b>（深入反思），和 clearer thinking 對等。"},
+{n:49, s:"Which phrase in the passage carries the meaning of “becoming important or starting having an effect in a particular situation”?（簡答題，2 分） {49}", f:"come into play", a:"come into play",
+ x:"第三段：In such moments, unconscious mental processes may <b>come into play</b>（開始發揮作用）。題目問 phrase，要寫完整片語，照原文的原形即可。"},
+{n:50, m:true, s:"According to the passage, which of the following statements are true?（多選題，4 分）", o:["Frequent interruptions can gradually reduce the mental capacity needed to stay focused.","The brain can process information more efficiently when people continuously switch their attention between different stimuli.","Quiet environments may help people develop new ideas by allowing unconscious mental processes to operate more freely.","People generally benefit more from complete silence than from moderate background noise.","Creative ideas usually appear only when people intentionally search for solutions.","Reducing external stimulation can completely prevent negative thoughts and feelings.","The main purpose of creating periods of silence is to eliminate all forms of modern communication."],
+ g:["頻繁干擾會逐漸降低專注所需的心力。","持續在不同刺激間切換注意力，大腦處理資訊更有效率。","安靜環境讓潛意識運作更自由，有助產生新想法。","一般來說完全安靜比適度背景音更有益。","創意通常只在刻意尋找解法時出現。","減少外在刺激能完全避免負面想法與感受。","創造安靜時段的主要目的是消除所有現代通訊。"], a:"AC",
+ x:"(A) 第二段 drain mental energy、exhaust the resources for concentration ✔。(C) 第三段 unconscious mental processes come into play ✔。(B) 與第二段相反；(D) 第四段說有人覺得適度背景音更舒服；(E) 第三段說創意常在 <b>not</b> actively searching 時出現；(F) 第四段說完全安靜反而可能讓人更意識到負面想法，completely 錯；(G) 最後一段說重點不是消除噪音。多選題每個選項獨立判斷，答錯 k 個得 (n−2k)/n 的分數。"}
+]}
+]},
+
+/* ───────── 第參部分：非選擇題 ───────── */
+{id:"open", tab:"非選擇題", range:"中譯英・作文", title:"第參部分：非選擇題", info:"中譯英 2 題共 8 分・英文作文 20 分",
+groups:[
+{label:"中譯英", note:"每題 4 分", items:[
+{n:51, d:"譯1", t:"tr", s:"網路詐騙經常利用假網站、吸引人的廣告和緊急訊息，誘騙民眾洩露個人資料。", f:"參考譯文", a:"譯",
+ r:"Online scams often use fake websites, attractive advertisements, and urgent messages to trick people into revealing their personal information.",
+ rs:["Internet fraud frequently makes use of fake websites, appealing ads, and urgent messages to deceive people into disclosing their personal data.","Online scammers often take advantage of fake websites, eye-catching advertisements, and urgent messages to lure people into giving away their personal information.","Fake websites, attractive advertisements, and urgent messages are often used in online scams to trick the public into revealing personal information.","Online fraud often relies on fake websites, tempting advertisements, and urgent messages to fool people into leaking their personal data."],
+ alt:["online scams → online fraud／Internet fraud","use → make use of／take advantage of／exploit","attractive → appealing／eye-catching／tempting","advertisements → ads","trick sb into V-ing → deceive／fool／lure sb into V-ing","reveal → disclose／leak／give away","personal information（不可數，不加 s）→ personal data"],
+ x:"句型：<b>S + use A, B, and C + to V</b>（利用…來…）。「誘騙某人做某事」用 <b>trick／deceive sb into V-ing</b>，into 後面接動名詞。information 不可數，不能寫 informations。三個名詞並列要用逗號＋and。"},
+{n:52, d:"譯2", t:"tr", s:"學會查證資訊並注意警訊，可以大幅降低成為網路詐騙受害者的風險。", f:"參考譯文", a:"譯",
+ r:"Learning to verify information and pay attention to warning signs can greatly reduce the risk of becoming a victim of online scams.",
+ rs:["Learning how to check facts and watch out for warning signs can significantly lower the risk of falling victim to online fraud.","If people learn to verify information and notice red flags, they can greatly reduce the risk of becoming victims of online scams.","By learning to verify information and paying attention to warning signs, we can considerably reduce our chances of being cheated online.","Knowing how to verify information and being alert to warning signs can sharply reduce the risk of becoming a victim of Internet fraud."],
+ alt:["verify information → check facts／fact-check","pay attention to → watch out for／be alert to／notice","warning signs → red flags","greatly → significantly／considerably／sharply","reduce → lower／decrease","become a victim of → fall victim to"],
+ x:"主詞是兩個動作 → 用動名詞 <b>Learning to V… and V…</b>，動名詞主詞視為單數（can 後面不受影響，但若用現在式要加 s）。<b>learn to verify… and (to) pay attention to…</b> 兩個原形對等。「…的風險」<b>the risk of V-ing</b>，of 後接 becoming。和第 1 題連貫，主題都是 online scams。"}
+]},
+{label:"英文作文", note:"至少 120 字", items:[
+{n:53, d:"作文", t:"es", s:"提示：以下左右兩圖各為 John 去年上、下半年下班後的休閒活動示意圖。請寫一篇英文作文，文分兩段。第一段描述兩圖所呈現的活動類型的改變。第二段寫出你下課（或下班）後會從事何種活動來紓壓，促進身心健康。", img:"e4-essay.jpg", alt_img:"左圖：John 癱在沙發上吃洋芋片、披薩、爆米花看電視，地上滿是垃圾食物。右圖：John 在健身房舉啞鈴，身材結實。", f:"範文", a:"範",
+ r:"<p>The two pictures show how John's after-work activities changed over the past year. In the first half of the year, John spent his evenings slumped on the sofa, munching on chips, pizza, and popcorn while staring at the TV. Junk food and empty boxes were scattered all over the floor, and he grew overweight and sluggish. In the second half of the year, however, John turned over a new leaf. Instead of being a couch potato, he started going to the gym after work. By lifting weights regularly, he built strong muscles and looked full of energy and determination.</p><p>As for me, I usually relieve stress after school by jogging along the riverbank near my home. When I run, I can leave my worries about tests behind and simply enjoy the fresh air and the sunset. Jogging not only keeps me physically fit but also clears my mind, so I sleep better at night and focus better in class the next day. Sometimes I invite my friends to run with me, which makes exercising even more fun. I believe a healthy body and a relaxed mind go hand in hand, and that is why jogging has become part of my daily routine.</p>",
+ alt:["couch potato 整天看電視的懶人","junk food 垃圾食物","slumped on the sofa 癱在沙發上","turn over a new leaf 改過自新、重新開始","work out／hit the gym 健身","relieve／release stress 紓壓","clear my mind 讓頭腦清醒","keep fit／stay in shape 保持健康身材","go hand in hand 相輔相成"],
+ x:"<b>第一段</b>：描述「改變」，用過去式；上半年 vs. 下半年要有轉折詞（however／in contrast／instead of），兩張圖各寫出 2–3 個看得到的細節（吃什麼、做什麼、身材）。<b>第二段</b>：用現在式寫自己的習慣，要包含「什麼活動」＋「怎麼紓壓」＋「對身心的好處」，最好有一個具體情境或例子。字數至少 120 字，範文約 210 字。"}
+]}
+]},
+
+/* ───────── 答案總表 ───────── */
+{id:"key", tab:"答案總表", range:"1–50", title:"答案總表", info:"點格子顯示答案，或用「全部顯示」", key:true}
+]
+}
 ];
