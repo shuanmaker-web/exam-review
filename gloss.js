@@ -2678,4 +2678,94 @@ take advantage of|利用
 make use of|利用
 fall victim to|成為…的受害者
 be alert to|對…保持警覺
+room|房間
+cozy|舒適的；溫馨的
+furniture|傢俱
+antique|古董的；古董
+wood|木頭
+secretary|秘書
+english|英文
+proficiency|精通；熟練
+fluent|流利的
+compensation|賠償
+nuclear|核能的
+nuclear power plant|核電廠
+jury|陪審團
+defendant|被告
+scene|現場
+murder|謀殺
+chinese new year|農曆新年
+suspect|嫌疑犯
+man|男人
+globalized|全球化的
+apple|蘋果
+model|模特兒；型號
+cover|封面
+fashion|時尚
+magazine|雜誌
+legend|傳奇人物
+alive|活著的
+admire|欽佩；仰慕
+reporter|記者
+interview|採訪
+university|大學
+dish|菜餚
+restaurant|餐廳
+worth|值得…的；價值…的
+put the blame on|把責任歸咎於
+blame|責怪
+lose|輸掉
+win|贏
+win the girl's heart|贏得女孩芳心
+listen|聽
+melody|旋律
+whoever|任何…的人
+as is often the case|這是常有的事
+case|情況
+math|數學
+physics|物理
+geography|地理
+surround|包圍；環繞
+stick out|突出；伸出
+sticking out|突出；伸出
+hope|希望
+read|閱讀
+article|文章
+motivate|激勵
+study|讀書；學習
+volunteer|志工
+thank|感謝
+parent|父母
+laptop|筆記型電腦
+dollar|元
+marvelous|很棒的；令人驚嘆的
+childhood|童年
+bring back to life|使復活；使重現
+cloud|雲
+sun|太陽
+wonder|奇觀
+scenic spot|景點
+scenic|風景優美的
+cup|杯子
+buy|買
+bought|買（buy 的過去式）
+yesterday|昨天
+desk|書桌
+plot|情節
+school shooting|校園槍擊案
+shooting|槍擊
+serious|嚴重的
+controversy|爭議
+player|玩家
+shooter|槍手
+police officer|警察
+characterize|以…為特色
+characterized by|以…為特色
+said|說（say 的過去式）
+death|死亡
+everyone|每個人
+stick|伸出；黏貼
+girl|女孩
+police|警察
+chinese|中國的；華人的
 `;

@@ -510,5 +510,106 @@ groups:[
 /* ───────── 答案總表 ───────── */
 {id:"key", tab:"答案總表", range:"1–50", title:"答案總表", info:"點格子顯示答案，或用「全部顯示」", key:true}
 ]
+},
+{
+id: "zj-rc4",
+name: "形容詞子句 (4)",
+sub: "趙捷英文・形容詞子句（4）・1150QE0204-B",
+secs: [
+
+/* ───────── 選擇題 ───────── */
+{id:"mc", tab:"選擇題", range:"1–25", title:"形容詞子句（4）", info:"第 1–25 題・單選",
+groups:[
+{label:"1–5", items:[
+{n:1, s:"This room, {1}, looks very cozy.",
+ o:["whose furniture includes an antique table","which there is antique furniture","where are many pieces of antique furniture","which furniture is made of wood"], a:"A",
+ x:"<b>whose＋N</b> 表所有格：the room's furniture → whose furniture，子句 whose furniture includes an antique table 完整。(B) which 後面 there is… 已完整，沒有缺主詞或受詞；(C) 要寫 where <b>there are</b> many pieces…；(D) which 不能直接修飾名詞，應為 whose furniture。"},
+{n:2, s:"We need a secretary {2}.",
+ o:["who's English skills are good","with a high level of proficiency in English","whose is good at English","that English is fluent"], a:"B",
+ x:"介系詞片語 <b>with＋N</b> 也能當形容詞修飾名詞（＝who has a high level of proficiency in English）。(A) who's＝who is，應為 whose English skills；(C) whose 後面要接名詞；(D) that 後面 English is fluent 已完整，關代沒有作用。"},
+{n:3, s:"The local residents, half of {3} having developed cancer, are asking for compensation from the nuclear power plant.",
+ o:["which","who","whom","them"], a:"D",
+ x:"空格後是 <b>having developed</b>（分詞），不是限定動詞，所以這裡不是關係子句，而是<b>獨立分詞構句</b>：half of them having developed cancer（＝and half of them have developed cancer）。若用關代要寫 half of whom <b>have</b> developed cancer。"},
+{n:4, s:"The jury didn't believe the reasons {4} the defendant said for his being at the scene of the murder.",
+ o:["which","why","what","how"], a:"A",
+ x:"子句 the defendant said ___ 中 said 缺受詞，要用關代 <b>which</b>（先行詞 the reasons 當 said 的受詞）。why 是關係副詞，後面要接完整子句（the reason why he was there），不能補受詞；what 本身含先行詞，不能接在 the reasons 後。"},
+{n:5, s:"Chinese New Year is the time {5} family members get together and welcome the coming year.",
+ o:["what","where","which","when"], a:"D",
+ x:"先行詞 the time 表時間，子句 family members get together… 完整 → 關係副詞 <b>when</b>（＝at which）。"}
+]},
+{label:"6–10", items:[
+{n:6, s:"That suspect doesn't look like such a man {6} would kill a person.",
+ o:["that","as","whom","like"], a:"B",
+ x:"先行詞前有 <b>such</b>，關代用 <b>as</b>（準關係代名詞）：such a man as would kill a person。同理 the same … as、as … as。"},
+{n:7, s:"In such a globalized world, {7} happens on the other side of the world will also affect us.",
+ o:["which","what","where","whichever"], a:"B",
+ x:"空格引導名詞子句當主詞，且在子句中當 happens 的主詞 → <b>what</b>（＝the thing that）。which 需要先行詞；whichever 指「有範圍的任一個」，這裡沒有選項範圍。"},
+{n:8, s:"There is no student in my class {8} knows this simple word, apple. That is, everyone knows what the word means.",
+ o:["which","whom","but","that"], a:"C",
+ x:"準關係代名詞 <b>but</b>＝who…not，用在否定先行詞後：no student but knows＝no student who doesn't know → 人人都知道（呼應 That is, everyone knows…）。用 that 意思會變成「沒有人知道」，與後句矛盾。"},
+{n:9, s:"Pam is the youngest model {9} on the cover of this fashion magazine.",
+ o:["appeared","to appear","who appear","appears"], a:"B",
+ x:"先行詞有 <b>the＋最高級／the first／the only</b> 時，可用 <b>to V</b> 修飾：the youngest model to appear＝who has appeared。(C) who 指 model（單數），動詞應為 appears；(D) 缺關代。"},
+{n:10, s:"Michael Jackson, {10}, still has many fans worldwide after his death.",
+ o:["whom was already a legend while alive","that many people have admired","who was admired by many people","with whom many reporters interviewed"], a:"C",
+ x:"逗號後的非限定用法，指人用 <b>who</b>（主格）。(A) 當主詞要用 who，不是 whom；(B) 非限定用法不能用 that；(D) interview 是及物動詞（interview sb），不需介系詞 with。"}
+]},
+{label:"11–15", items:[
+{n:11, s:"National Taiwan University, {11} I graduated, is considered to be one of the most prestigious universities in Taiwan.",
+ o:["which","from which","there","that"], a:"B",
+ x:"<b>graduate from</b> 某校 → 介系詞移到關代前：from which I graduated（＝which I graduated from）。graduate 是不及物，所以單用 which 會缺介系詞；非限定用法不用 that。"},
+{n:12, s:"The dishes in this restaurant cost more {12} they are really worth.",
+ o:["what","than","which","as"], a:"B",
+ x:"前面有比較級 <b>more</b> → 用 <b>than</b>（準關係代名詞，代替 worth 的受詞）：cost more than they are really worth 價格高於實際價值。"},
+{n:13, s:"Let's not put the blame on anyone. I believe that there is no one on the team but {13}.",
+ o:["wants to lose the game","doesn't want to lose the game","wants to win the game","doesn't want to win the game"], a:"C",
+ x:"<b>no one but＋V</b>＝no one who doesn't V。不要怪任何人 → 相信隊上「沒有人不想贏」：no one but wants to win the game。(B)(D) but 已含否定，再加 doesn't 會雙重否定，意思相反。"},
+{n:14, s:"We want to know the way {14} you win the girl's heart.",
+ o:["how","which","that","where"], a:"C",
+ x:"<b>the way 與 how 不能並用</b>：寫 the way／how／the way that／the way in which。which 後面要缺主詞或受詞，這裡 you win the girl's heart 完整。"},
+{n:15, s:"{15} has listened to his music will be fascinated by the elegant melody.",
+ o:["Those who","No matter who","Whoever","Who"], a:"C",
+ x:"<b>Whoever</b>＝anyone who，引導名詞子句當主詞，動詞用單數 has listened。(A) Those who 要接複數動詞 have listened；(B) No matter who 引導副詞子句，不能當主詞。"}
+]},
+{label:"16–20", items:[
+{n:16, s:"{16} is often the case, the boys in this class are good at math, physics, and chemistry, while girls are good at English, history, and geography.",
+ o:["Which","That","As","What"], a:"C",
+ x:"<b>As is often the case</b>（這是常有的事）是固定用法，as 代替後面整個主要子句，可放句首。Which is often the case 只能放在主要子句後面（…, which is often the case）。"},
+{n:17, s:"The island is surrounded by about 100 other islands, some of {17} being just rocks sticking out of the sea.",
+ o:["which","them","that","what"], a:"B",
+ x:"空格後是 <b>being</b>（分詞），不是限定動詞 → 獨立分詞構句：some of them being just rocks。若用關代要寫 some of which <b>are</b> just rocks。（與第 3 題同類）"},
+{n:18, s:"The teacher hopes that {18} reads this article will be motivated to study harder.",
+ o:["no matter who","whoever","who","those who"], a:"B",
+ x:"空格引導名詞子句當 that 子句的主詞 → <b>whoever</b>（＝anyone who），單數動詞 reads。(D) those who 要接複數 read；no matter who 不能當主詞。"},
+{n:19, s:"Lisa is a volunteer {19} ambition in life is to help more poor children.",
+ o:["whose","who","that","whom"], a:"A",
+ x:"the volunteer's ambition → <b>whose ambition</b>，空格後直接接名詞，用所有格關代。"},
+{n:20, s:"I want to thank my parents and teachers for making me {20} I am today.",
+ o:["who","whom","that","what"], a:"D",
+ x:"<b>what I am today</b>（今天的我）是固定用法，what＝the person that，名詞子句當 making me 的受詞補語。"}
+]},
+{label:"21–25", items:[
+{n:21, s:"There are five models of laptops for you to choose from, three of {21} cost more than 50,000 dollars.",
+ o:["whichever","them","that","which"], a:"D",
+ x:"逗號後有限定動詞 <b>cost</b>，兩個子句之間沒有連接詞 → 要用關代連接：three of <b>which</b> cost…（＝and three of them cost…）。用 them 會變成兩句逗號相連；of 後面不能接 that。與第 3、17 題對照：後面是分詞用 them，是動詞用 which。"},
+{n:22, s:"Disneyland is a marvelous place {22} will bring your childhood dreams back to life.",
+ o:["which","at which","where","what"], a:"A",
+ x:"子句 ___ will bring… 缺主詞 → 關代 <b>which</b>。先行詞是地方不一定用 where：where 是關係副詞，後面要接完整子句。"},
+{n:23, s:"The way {23} the clouds change the colors when the sun sets is a natural wonder at this scenic spot.",
+ o:["that","which","how","from which"], a:"A",
+ x:"the way 後可接 <b>that</b> 或 in which（也可省略），但 <b>the way how</b> 不可並用。the clouds change the colors 完整，所以 which 不行。（原卷印作 the clouds changes，主詞 clouds 是複數，應為 change。）"},
+{n:24, s:"The cup {24} I bought yesterday is on the desk.",
+ o:["which","of which","who","whom"], a:"A",
+ x:"先行詞 the cup 是物，當 bought 的受詞 → <b>which</b>（也可用 that 或省略）。who／whom 指人。"},
+{n:25, s:"A video game {25} the plot of school shootings caused serious controversy by allowing players to play either as the shooter or as a police officer.",
+ o:["which characterizes","features","featured by","characterized by"], a:"D",
+ x:"主要動詞是 caused，空格要修飾 a video game。<b>characterized by N</b>（以…為特色）＝which is characterized by。(A) 遊戲「描述特徵」劇情，方向相反；(B) 缺關代，兩個動詞；(C) 應為主動 featuring the plot（＝which features）。"}
+]}
+]},
+
+/* ───────── 答案總表 ───────── */
+{id:"key", tab:"答案總表", range:"1–25", title:"答案總表", info:"點格子顯示答案，或用「全部顯示」", key:true}
+]
 }
+
 ];
