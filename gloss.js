@@ -2768,4 +2768,815 @@ stick|伸出；黏貼
 girl|女孩
 police|警察
 chinese|中國的；華人的
+able|能夠的（be able to）
+aboard|在船上
+accurately|準確地
+acquire|取得
+action|行動（in action 在運作中）
+in action|正在運作；實際發揮作用
+acts|行為（act 複數）
+adaptation|適應
+adaptive|適應的；調適的
+addictive|使人上癮的
+adequate|足夠的
+administration|政府；行政當局
+afford|負擔得起
+africa|非洲
+against|對抗；反對
+against all odds|儘管困難重重
+agreeable|宜人的；令人愉快的
+alliances|聯盟；合作關係（alliance 複數）
+alongside|在…旁邊；與…一起
+ancestors|祖先（ancestor 複數）
+ancestral|祖先的
+ancient|古老的
+antibiotic|抗生素（的）
+anxious|焦慮的
+apartment|公寓
+applying|應用（apply 現在分詞）
+approaches|方法（approach 複數）
+arise|出現；發生
+arranging|安排（arrange 現在分詞）
+artifacts|手工藝品；文物（artifact 複數）
+assist|協助
+association|聯想；協會
+assumed|認為；假定（assume 過去式）
+atlantic|大西洋（的）
+attach|附加（attach importance to 重視）
+attach importance to|重視
+attempt|嘗試
+attract|吸引
+audience|觀眾；聽眾
+author|作者
+automatic|自動的
+baader-meinhof|巴德爾－邁因霍夫（德國極左派組織名）
+baader-meinhof phenomenon|巴德爾－邁因霍夫現象（頻率錯覺）
+backdrop|背景
+bacteria|細菌
+baffin island|巴芬島
+baffin|巴芬（島名）
+baobab|猴麵包樹
+bat|蝙蝠
+bathroom|浴室；廁所
+beat around the bush|拐彎抹角
+beaten around the bush|拐彎抹角
+beating heart|跳動的心臟；核心
+beating|跳動的
+bees|蜜蜂（bee 複數）
+beetles|甲蟲（beetle 複數）
+belonged|屬於（belong 過去式）
+bias|偏見；偏誤
+big|大的
+bin|箱子；桶
+biodiversity|生物多樣性
+biosciences|生物科學
+biotech|生物科技（的）
+birdman|鳥人
+birds|鳥（bird 複數）
+births|出生（birth 複數）
+blocked|阻擋（block 過去式）
+bloom|開花
+blossoms|花朵（blossom 複數）
+bookstore|書店
+bran|麩皮；米糠
+bran bin|裝麩皮的箱子
+broadcast|宣傳；廣播
+broader|更廣泛的；更寬的
+build|建立
+bundle|一捆；一束
+bush|灌木叢
+butterflies|蝴蝶（butterfly 複數）
+butterflies in your stomach|心裡七上八下；緊張
+cancel|取消
+canoe|獨木舟
+captures|捕捉；呈現（capture 第三人稱）
+cargo|（船、飛機的）貨物
+carve|雕刻
+cast|演員陣容
+caters|迎合；滿足（cater 第三人稱）
+cater to|迎合；滿足…的需求
+caters to|迎合；滿足…的需求
+caught|吸引；抓住（catch 過去分詞）
+catch one's eye|引起某人注意
+cease|停止
+cease operations|停業
+center|中心
+channel|水道；海峽；管道
+channels|管道（channel 複數）
+chants|頌歌；吟唱（chant 複數）
+child|小孩
+childish|幼稚的
+chili|辣椒
+chili powder|辣椒粉
+china|中國
+circle|圓圈
+circle of life|生命循環
+cited|引用；援引（cite 過去式）
+civilization|文明
+claim|宣稱；主張
+clever|聰明的；巧妙的
+cling|緊抓；依戀
+clinical|臨床的；（用語）正式科學的
+closet|衣櫃
+clothes|衣服
+cloudless|無雲的
+coarse|粗糙的
+coats|毛皮（coat 複數）
+coincidence|巧合
+collapse|瓦解；崩潰
+collectibles|收藏品（collectible 複數）
+collecting|收集（collect 現在分詞）
+collectively|集體地；統稱
+collectively known as|統稱為
+collector|收藏家
+colossal|巨大的（公司名 Colossal Biosciences）
+communicate|溝通
+competition|競爭
+composition|組成；作品
+compromises|妥協（compromise 複數）
+reach compromises|達成妥協
+conclude|下結論；結束
+confirmation|確認；證實
+confirmation bias|確認偏誤
+conflict|衝突
+conservation-washing|保育漂綠（假借保育之名包裝）
+considerable|相當大的
+contributes|做出貢獻（contribute 第三人稱）
+contributions|貢獻（contribution 複數）
+control|控制
+convinced|確信的
+cooperative|合作的
+coping|應對；調適（cope 現在分詞）
+coping mechanism|應對機制；調適方式
+copies|副本（copy 複數）
+copy|副本；複本
+county|郡
+crises|危機（crisis 複數）
+crisis|危機
+criticize|批評
+cult|崇拜；教派
+currency|貨幣；通行物
+social currency|社交貨幣
+curious coincidence|奇妙的巧合
+curry|咖哩
+curve|彎曲
+damp|潮濕的
+dartmouth|達特茅斯（英國港口）
+date|約會；日期
+dawn|黎明
+de-extinction|物種復活；去滅絕
+debut|首次亮相；首播
+decades|數十年（decade 複數）
+deceased|已故的
+declined|衰退（decline 過去式）
+dedicated|專注的；致力於…的
+deepens|加深（deepen 第三人稱）
+defining|定義（define 現在分詞）
+delicate|脆弱的；精細的
+deliver|遞送；交付
+delivered|遞送（deliver 過去分詞）
+dependent|依賴的
+deprivations|匱乏；艱困（deprivation 複數）
+digest|消化
+digestive|消化的
+digestive tract|消化道
+dire|可怕的
+dire wolf|恐狼（已滅絕的史前狼）
+dire wolves|恐狼（複數）
+dire-ish|有點像恐狼的
+directly|直接地
+disagreed|意見不合（disagree 過去式）
+dishonest|不誠實的
+dismiss|解散；不予考慮
+displacement|被迫遷離
+display|展現；呈現
+disrupted|擾亂（disrupt 過去分詞）
+distribution|分布
+divine|神聖的
+divinely|神聖地；由神
+divinely chosen|神選的
+dividing|分配（divide 現在分詞）
+dna|DNA；去氧核糖核酸
+downward|向下
+due|預期的；應得的
+in due time|在適當的時候
+dusk|黃昏
+dutch|荷蘭人（的）
+dynamic|有活力的；動態的
+ease|緩和；減輕
+echo|回音；呼應
+echo back|回應；反映
+echoes|回音（echo 複數）
+edited|編輯（edit 過去式）
+egg|蛋
+egyptian|埃及的
+egyptian fruit bat|埃及果蝠
+electronic|電子的
+elizabeth|伊莉莎白
+eloquent|口才好的
+embryos|胚胎（embryo 複數）
+emit|散發；發出
+emperor|皇帝
+empire|帝國
+encounter|相遇；遭遇
+engage|參與
+engage in|參與；從事
+engineer|設計；改造（基因）
+england|英格蘭；英國
+enhance|提升；增強
+entire|整個的
+entrusted|委託（entrust 過去式）
+episode|（影集）一集
+escape|逃離
+estranged|疏遠的
+estranged from|與…疏遠
+everything|一切
+everywhere|到處
+evident|明顯的
+evil|邪惡
+evoke|喚起
+exchange|交換
+excitedly|興奮地
+excuse|藉口
+exert|施加（影響、壓力）
+exert control over|對…施加控制
+exhibition|展覽
+exist|存在
+existing|現存的
+expansion|擴展
+expect|預期
+experience|經驗；體驗
+explores|探索（explore 第三人稱）
+expose|揭露
+extinct|滅絕的
+extinction|滅絕
+extracted|萃取；提取（extract 過去式）
+facial|臉部的
+facial recognition|臉部辨識
+fade|凋謝；褪色
+fairly|公平地
+familiar|熟悉的
+fan|粉絲
+fan theories|粉絲理論；粉絲推測
+far-left|極左派的
+farm|農場
+feat|壯舉；成就
+fence|籬笆
+sit on the fence|騎牆觀望；不表態
+sat on the fence|騎牆觀望；不表態
+feel out of place|覺得格格不入
+felt out of place|覺得格格不入
+out of place|格格不入
+fermented|發酵的
+fiber-rich|富含纖維的
+fight|對抗；戰鬥
+final|期末的；最後的
+findings|研究結果（finding 複數）
+finish|完成
+fish|魚
+fishing|捕魚
+flickering|閃爍的
+floral|花的
+flower|花
+fog|霧
+folding|摺疊（fold 現在分詞）
+fond|美好的；喜愛的
+follow sb's lead|跟隨某人的帶領
+footage|影片；畫面
+force|力量
+forwarded|轉寄（forward 過去式）
+fossilized|成為化石的
+fragile|脆弱的
+fragrance|香味
+frame|陷害；栽贓
+frank|坦白的
+to be frank|坦白說
+frankensteinian|科學怪人式的
+frequency|頻率
+frequency illusion|頻率錯覺
+friendship|友誼
+front|前面
+fueled|推動；加劇（fuel 過去分詞）
+full-scale|實物大小的
+function|功能
+fundamental|基本的
+gaba|GABA（一種神經傳導物質）
+galleries|展廳（gallery 複數）
+gallery|展廳；美術館
+gen z|Z 世代
+gen zer|Z 世代的人
+gen zers|Z 世代的人們
+genes|基因（gene 複數）
+genome|基因組
+genomes|基因組（genome 複數）
+genome-editing|基因編輯
+genuine|真正的
+genuinely|真正地
+germany|德國
+german|德國的
+giant|巨人；龐然大物
+gigantic|巨大的
+give in|讓步；屈服
+goals|目標（goal 複數）
+grasping|抓住（grasp 現在分詞）
+greenland|格陵蘭
+grey|灰色的
+grey wolf|灰狼
+grip|掌控；緊握
+hold a strong grip on|牢牢掌控
+grown|變得（grow 過去分詞）
+gut|腸道
+gut-brain|腸腦的
+gut-brain connection|腸腦連結
+gut microbiome|腸道菌相
+habits|習慣（habit 複數）
+handful|少數；一把
+a handful of|少數的
+handle|處理
+hang|懸掛
+hang down|垂下
+hanging upside down|倒掛
+upside down|顛倒地
+happiness|快樂
+headed for|朝…前進
+headed|前往（head 過去式）
+height|高峰；高度
+at the height of|在…的巔峰
+helpful|有幫助的
+highlights|強調（highlight 第三人稱）
+hired|雇用（hire 過去分詞）
+homeownership|擁有自己的房子
+hospitable|適宜生存的；好客的
+humanity|人類
+hung|懸掛（hang 過去式）
+hybrids|混種；雜交種（hybrid 複數）
+hype|大肆宣傳；炒作
+hyperactive|過動的
+icon|代表性象徵
+iconic|具代表性的
+icons|象徵（icon 複數）
+idioms|慣用語（idiom 複數）
+ill|生病的
+ill health|健康不佳
+illustrate|說明；舉例
+imagined|想像（imagine 過去分詞）
+immaturity|不成熟
+immense|巨大的
+immersive|沉浸式的
+imply|暗示
+importance|重要性
+impressive|令人印象深刻的
+keep in check|控制；抑制
+indeed|確實
+independent|獨立的
+independent thinking|獨立思考
+india|印度
+east india company|東印度公司
+inflammation|發炎
+ingredients|要素；成分（ingredient 複數）
+inland|向內陸
+innocent|無辜的
+innovation|創新
+instability|不穩定
+instantly|立即地
+instinct|本能；直覺
+instruction|教學
+intensively|密集地
+interact|互動
+interactive|互動式的
+interest|興趣
+interestingly|有趣的是
+interpret|詮釋；解讀
+intuition|直覺
+investigation|研究；調查
+investment|投入；投資
+emotional investment|情感投入
+irresistible|無法抗拒的
+issue|問題；議題
+jellycat|Jellycat（絨毛玩具品牌）
+jewelry|珠寶
+joy|喜悅
+kids|小孩（kid 複數）
+knew|知道（know 過去式）
+label|名稱；標籤
+labubu|Labubu（公仔角色）
+lancashire|蘭開夏（英國郡名）
+landfall|登陸
+make landfall|（船）抵達陸地
+lanterns|燈籠（lantern 複數）
+latin|拉丁文
+learners|學習者（learner 複數）
+legacy|遺產；傳承
+letter|信
+link|連結
+lion king|獅子王
+lion|獅子
+locked|鎖定（lock 過去分詞）
+lock A to B|把 A 綁定於 B
+loneliness|孤獨
+long-extinct|滅絕已久的
+loyalties|忠誠（loyalty 複數）
+loyalty|忠誠
+luggage|行李
+mailbox|信箱
+majesty|陛下
+her majesty|女王陛下
+mammoth-like|像長毛象的
+mana|瑪納（神聖的靈力）
+manageable|可掌控的
+manchu|滿族（的）
+mandrill|山魈
+manipulations|操弄（manipulation 複數）
+genetic manipulations|基因操弄
+markers|標記（marker 複數）
+genetic markers|基因標記
+marvels|驚嘆（marvel 第三人稱）
+marvel at|對…驚嘆
+masterful|高明的
+maturity|成熟
+maximize|使最大化
+meanwhile|同時；另一方面
+mechanism|機制
+memory|記憶
+in recent memory|近年來
+mend|修補
+merchandise|商品
+mere|僅僅的
+metal|金屬
+mice|老鼠（mouse 複數）
+micro-documentary|微紀錄片
+microbes|微生物（microbe 複數）
+microbiome|菌相；微生物群系
+milder|較溫和的（mild 比較級）
+misleading|誤導的
+miss the mark|失準；沒達到目標
+missed the mark|失準；沒達到目標
+misunderstandings|誤解（misunderstanding 複數）
+moai|摩艾石像
+moai-based|以摩艾石像為中心的
+monitor|監測
+monster|怪物
+monsters|怪物（monster 複數）
+mood|情緒
+moths|蛾（moth 複數）
+mouse|老鼠
+multiple|多個的
+multiple-choice|選擇題的
+myth|迷思；神話
+navel|肚臍
+nectar|花蜜
+needless|不必要的
+neglect|忽視；疏忽
+nerve|神經
+vagus nerve|迷走神經
+netflix|Netflix（串流平台）
+neurotransmitters|神經傳導物質（neurotransmitter 複數）
+newspaper|報紙
+nocturnal|夜行的
+normal|正常的
+northwest|西北的
+northwest passage|西北航道
+nostalgia|懷舊
+notions|觀念（notion 複數）
+nurture|培育；滋養
+objective|客觀的
+objects|物品（object 複數）
+observation|觀察
+obsession|著迷；狂熱
+occupied|佔據（occupy 過去式）
+occurrence|發生的事；現象
+odds|困難；機率
+on edge|緊張不安
+on the spot|當場
+at a loss|不知所措
+at risk|有危險
+at best|頂多；充其量
+on their own terms|依照自己的方式
+on one's own terms|依照自己的方式
+once-eradicated|曾被根除的；已滅絕的
+once-in-a-generation|一個世代才一次的
+over-report|誇大報告
+overthrown|推翻（overthrow 過去分詞）
+overwhelming|令人難以承受的
+pace|步調
+at one's own pace|依自己的步調
+at their own pace|依自己的步調
+pacific|太平洋
+painkiller|止痛藥
+pale|淺色的；蒼白的
+pan|潘（Peter Pan 彼得潘）
+peter pan effect|彼得潘效應
+parcel|包裹
+partners|夥伴（partner 複數）
+partnerships|合作關係（partnership 複數）
+passed|傳給（pass 過去式）
+path|路徑
+pause|暫停
+pelts|毛皮（pelt 複數）
+peninsula|半島
+ungava peninsula|Ungava 半島
+perception|感知；看法
+petals|花瓣（petal 複數）
+picnic|野餐
+pitch in|出力幫忙
+plastic|塑膠
+plastic waste|塑膠垃圾
+play a part|發揮作用
+play their part|發揮作用
+play god|扮演上帝；擅自操控生命
+playing god|扮演上帝；擅自操控生命
+ploy|手段；策略
+plush|絨毛的
+plush toys|絨毛玩具
+plushies|絨毛玩偶（plushie 複數）
+policy|政策
+pollinate|授粉
+pollination|授粉
+pollinator|授粉者
+pollinators|授粉者（pollinator 複數）
+polynesians|玻里尼西亞人
+pools|一池；大量（pool 複數）
+pop-up|快閃的
+pop-up events|快閃活動
+popular|流行的
+popularity|受歡迎
+portuguese|葡萄牙人（的）
+position|地位；位置
+powder|粉
+prepared|準備（prepare 過去式）
+preparing|準備（prepare 現在分詞）
+present|存在的；在場的（adj.）
+presentation|上台報告；簡報
+presentations|報告（presentation 複數）
+presenting|報告；呈現（present 現在分詞）
+pressing|迫切的
+priority|優先事項
+probiotics|益生菌（probiotic 複數）
+promotion|促銷；升遷
+property|財產
+proposing|提出（propose 現在分詞）
+prospered|繁榮（prosper 過去式）
+prosperous|繁榮的
+proven|經過證實的
+psychic|有超能力的
+psychic powers|超能力
+psychologists|心理學家（psychologist 複數）
+pups|幼獸（pup 複數）
+pushed|推進（push 過去式）
+puzzled|使困惑（puzzle 過去分詞）
+quarry|採石場
+queen|女王
+quite|相當；完全
+quote|引言；名言
+rafiki|拉飛奇（獅子王中的山魈）
+rapa nui|拉帕努伊（復活節島及其居民）
+rano raraku|拉諾拉拉庫火山
+ratcliffe|拉特克里夫（倫敦地名）
+realities|現實（reality 複數）
+reality|現實
+relatable|能引起共鳴的
+related|有共鳴；講述（relate 過去式）
+relations|關係（relation 複數）
+relax|放鬆
+relief|緩解；解脫
+reluctant|不情願的
+remember|記得
+remind|提醒
+replica|複製品
+report|報告
+reproduce|繁殖
+reproduction|繁殖
+reserved|保留；預訂（reserve 過去式）
+resilient|有韌性的
+resolve|解決
+resource|資源
+responsibilities|責任（responsibility 複數）
+responsible|負責的
+be responsible for|負責
+restoration|恢復；復育
+restore|恢復；修復
+restrictions|限制（restriction 複數）
+resume|恢復；重新開始
+retained|保留（retain 過去式）
+retrieve|取回
+revelation|揭露；啟示
+reversible|可逆轉的
+revival|復活；復興
+ritual|儀式
+rituals|儀式（ritual 複數）
+robbery|搶劫
+rodent|囓齒動物
+rongorongo|朗格朗格（復活節島文字）
+root for|為…加油
+rooting for|為…加油
+roughly|大約；粗略地
+route|路線
+trade route|貿易路線
+rusty|生鏽的
+sacred|神聖的
+scent|氣味
+script|文字；書寫系統
+seasons|（影集）季（season 複數）
+selection|選拔；挑選
+selective|選擇性的
+selective attention|選擇性注意
+sellers|賣家（seller 複數）
+semester|學期
+serotonin|血清素
+set off|出發
+share|分擔；分享
+share the workload|分擔工作量
+shed|散發；揭示
+shed light on|闡明；說明
+sheets|大片（sheet 複數）
+sheets of ice|大片浮冰
+shelves|架子（shelf 複數）
+shocking|令人震驚的
+shoulders|肩膀（shoulder 複數）
+shrink|縮小
+sighting|目擊；看見
+silent|安靜的；無聲的
+simulation|模擬
+single out|挑出；特別挑選
+skies|天空（sky 複數）
+skillfully|巧妙地
+skyrocketing|飆漲的
+slender|苗條的
+slides|投影片（slide 複數）
+slightly|稍微
+smell|氣味；發出臭味
+snowballing|如滾雪球般擴大（snowball 現在分詞）
+sociable|善於交際的
+software|軟體
+soil|土壤
+solitary|孤單的；單獨的
+somehow|不知為何
+sooty tern|烏燕鷗
+sooty|黑煙色的
+soundtrack|配樂
+source|來源
+spanish|西班牙文
+specific|特定的
+stabilizing|穩定（stabilize 現在分詞）
+stale|不新鮮的；陳腐的
+stalks|花梗（stalk 複數）
+statues|雕像（statue 複數）
+stephen king|史蒂芬・金（美國小說家）
+stolen|偷來的（steal 過去分詞）
+stomach|胃
+stone-age|石器時代的
+strange|奇怪的
+stranger things|《怪奇物語》（Netflix 影集）
+straw-colored|稻草色的
+straw-colored fruit bat|黃毛果蝠
+stubborn|頑強的；固執的
+stuck|（名稱）沿用下來（stick 過去式）
+sturdier|較堅固的（sturdy 比較級）
+substance|物質
+suited|適合的
+be suited for|適合
+sulfur|硫磺
+sulfur-like|像硫磺的
+sung|唱（sing 過去分詞）
+sunshine|陽光
+surrogate|代理的；代孕的
+sweet|甜的
+symptoms|症狀（symptom 複數）
+tablets|木板；石板（tablet 複數）
+talked-about|受熱議的
+tap into|觸及；利用
+teaching|教學
+teammate|隊友；組員
+technique|技術
+television|電視
+tend|傾向（tend to）
+tendency|傾向
+term|術語；名稱
+theories|理論（theory 複數）
+themed|有主題的
+there's no way|不可能；沒辦法
+it's never too late|永遠不嫌晚
+it's worth a try|值得一試
+thick|粗的；厚的
+thousands|數千（thousand 複數）
+threatened|受威脅（threaten 過去分詞）
+throne|王位
+toki|石斧（復活節島工具）
+topics|主題（topic 複數）
+tore|撕開（tear 過去式）
+tore it open|把它撕開
+toys|玩具（toy 複數）
+tracks|追蹤（track 第三人稱）
+tract|道；管
+trend|趨勢；潮流
+tribal|部落的
+trillions|數兆（trillion 複數）
+troubling|令人困擾的
+trump|川普
+trunk|樹幹
+tune out|不理會；忽略
+turmoil|動盪
+turn back|折返
+unattainable|無法達成的
+uncertainty|不確定性
+unchecked|未受控制的
+left unchecked|放任不管
+unclear|不清楚的
+uncomplicated|單純的
+undeciphered|未被破解的
+uneventful|平靜無事的
+unexpected|意外的
+unfinished|未完成的
+unfold|展開；綻放
+universe|宇宙
+unnecessary|不必要的
+unusual|不尋常的
+unwell|身體不適的
+urge|衝動
+via|經由
+viewers|觀眾（viewer 複數）
+visit|拜訪；造訪
+vital|極重要的
+voice|表達（意見）
+voice concerns|表達疑慮
+volcanic|火山的
+volcano|火山
+voyage|航行
+wanli|萬曆（明朝皇帝）
+war|戰爭
+warrior|戰士
+waste|垃圾；廢棄物
+water-storing|儲水的
+weakened|削弱（weaken 過去式）
+westward|向西
+weymouth|韋茅斯（英國探險家 George Weymouth）
+winner|勝利者
+wipe out|消滅
+wise|有智慧的
+with limited resources|資源有限
+withdraw|提（款）；撤回
+wolf|狼
+wolves|狼（wolf 複數）
+wooly|毛茸茸的
+wooly mouse|長毛鼠
+workload|工作量
+workshop|工坊
+woven|編織；融入（weave 過去分詞）
+woven into|融入…之中
+wrote in|投書
+write in|投書
+omit|省略；刪去
+recipe|食譜
+reclaim|找回；收回
+recognize|認出；認可
+record office|檔案館
+redirect|轉向；改用於
+regulation|調節
+speak|說話
+speaking|口說（speak 現在分詞）
+speaking skills|口說能力
+summarizing|總結（summarize 現在分詞）
+thai|泰國的
+thai curry|泰式咖哩
+vanish|消失
+west|西方
+west africa|西非
+east africa|東非
+four|四
+three|三
+third|第三的
+ton|公噸
+question|問題
+planned|計畫（plan 過去分詞）
+as planned|按照計畫
+office|辦公室
+shown|顯示（show 過去分詞）
+otherwise|否則
+september|九月
+july|七月
+classmates|同學（classmate 複數）
+earlier|較早地
+gave|給（give 過去式）
+gave a report|做報告
+hearing|聽到（hear 現在分詞）
+hour|小時
+late|晚的
+mention|提到
+disney|迪士尼
+hawkins|霍金斯（劇中小鎮名）
+the goonies|《七寶奇謀》（電影）
+goonies|《七寶奇謀》（電影）
+moai kavakava|摩艾卡瓦卡瓦（祖先木雕像）
+kavakava|卡瓦卡瓦（祖先木雕像）
+te pito o te henua|世界的肚臍（拉帕努伊語）
+va'a|瓦阿獨木舟（玻里尼西亞語）
+stream ocean|Stream Ocean（瑞士新創公司）
+soilytix|Soilytix（德國新創公司）
+romulus|羅穆盧斯（恐狼名）
+remus|雷穆斯（恐狼名）
+khaleesi|卡麗熙（恐狼名）
+crosse|克羅斯（家族名）
+george weymouth|喬治・韋茅斯（英國探險家）
+mark|目標；標記
+tern|燕鷗
 `;

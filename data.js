@@ -285,6 +285,234 @@ groups:[
 }
 ,
 {
+id: "bbk115-e3",
+name: "北北基模考 E3",
+sub: "北北基 115 學年度第二次學測聯合模擬考試・英文考科（115-E3）",
+secs: [
+
+/* ───────── 一、詞彙題 ───────── */
+{id:"voc", tab:"詞彙題", range:"1–10", title:"一、詞彙題", info:"第 1–10 題・每題 1 分・共 10 分",
+groups:[
+{label:"1–5", items:[
+{n:1, s:"Pearl checked the mailbox every day after placing an order online, and when the {1} finally arrived, she tore it open excitedly.",
+ o:["cargo","bundle","parcel","luggage"], g:["（船、飛機的）貨物","一捆；一束","包裹","行李"], a:"C",
+ x:"網購、每天查看信箱、拆開 → 寄來的「包裹」。<b>parcel</b>＝package。cargo 是大宗貨運，luggage 是旅行行李，都不會寄到信箱。"},
+{n:2, s:"Chloe looks surprisingly {2} in that black dress. Is it the color, or has she actually lost some weight?",
+ o:["superior","eloquent","expressive","slender"], g:["較優秀的","口才好的","富有表情的","苗條的"], a:"D",
+ x:"後句 has she actually lost some weight（真的瘦了嗎）是線索 → 穿黑洋裝看起來很「苗條」。<b>slender</b>＝slim。"},
+{n:3, s:"Doctors warn that the painkiller contains a highly addictive {3} that could leave patients dependent on it within weeks.",
+ o:["composition","substance","resource","presence"], g:["組成；作品","物質","資源","存在；出席"], a:"B",
+ x:"止痛藥含有容易成癮的「物質」。<b>an addictive substance</b>；substance abuse 是藥物濫用。leave sb dependent on N 使某人依賴…。"},
+{n:4, s:"If you prefer a milder flavor, you can {4} the chili powder from the recipe when you make the Thai curry.",
+ o:["withdraw","dismiss","neglect","omit"], g:["提（款）；撤回","解散；不予考慮","忽視；疏忽","省略；刪去"], a:"D",
+ x:"想要口味溫和一點 → 從食譜中「省略」辣椒粉。<b>omit A from B</b> 從 B 中刪去 A（n. omission）。neglect 是「疏忽、沒照顧好」，是不小心的，不是刻意不加。"},
+{n:5, s:"Don’t put those clothes into the closet while they are still {5}. Otherwise, they may start to smell.",
+ o:["damp","stale","coarse","rusty"], g:["潮濕的","不新鮮的；陳腐的","粗糙的","生鏽的"], a:"A",
+ x:"衣服還「濕」就收進衣櫃會發臭。<b>damp</b>＝slightly wet。stale 形容食物、空氣不新鮮，不是收衣服前的狀態。"}
+]},
+{label:"6–10", items:[
+{n:6, s:"The English final exam contains 100 multiple-choice questions; it’s {6} impossible to finish them all in just one hour!",
+ o:["urgently","practically","intensively","roughly"], g:["緊急地","幾乎；實際上","密集地","粗略地；大約"], a:"B",
+ x:"一小時寫一百題「幾乎」不可能。<b>practically impossible</b>＝almost／virtually impossible。roughly 修飾數字（roughly 100），不修飾 impossible。"},
+{n:7, s:"I can’t explain how I knew. I just had an {7} that Lily would cancel the date before she even called me.",
+ o:["association","explanation","observation","intuition"], g:["聯想；協會","解釋","觀察","直覺"], a:"D",
+ x:"I can’t explain how I knew（說不出為什麼知道）→ 是「直覺」。<b>have an intuition that + 子句</b>（adj. intuitive）。explanation 和前句「無法解釋」矛盾。"},
+{n:8, s:"It’s hard to find a physical bookstore now, as so many have been forced to {8} operations due to competition from online sellers.",
+ o:["mend","resume","cease","vary"], g:["修補","恢復；重新開始","停止","變化"], a:"C",
+ x:"實體書店難找，因為很多被迫「停止」營業。<b>cease operations</b> 停業（n. ceasefire 停火）。resume operations 是「恢復營業」，方向相反。"},
+{n:9, s:"It was such an {9} day for a picnic, with soft sunshine, a gentle breeze, and clear, cloudless skies.",
+ o:["available","agreeable","eligible","evident"], g:["可取得的；有空的","宜人的；令人愉快的","有資格的","明顯的"], a:"B",
+ x:"陽光柔和、微風、晴空 → 「宜人的」野餐天。<b>agreeable weather／day</b>。注意冠詞 an，四個選項都以母音開頭，要靠語意判斷。"},
+{n:10, s:"The dishonest police officer {10} an innocent man for the robbery by secretly placing stolen jewelry in his apartment.",
+ o:["framed","provoked","suspected","pursued"], g:["陷害；栽贓","激怒；引起","懷疑","追捕；追求"], a:"A",
+ x:"偷偷把贓物放進無辜者的公寓 → 「栽贓」。<b>frame sb for N</b> 誣陷某人犯某罪。suspect 是 suspect sb <b>of</b> N，介系詞不合。"}
+]}
+]},
+
+/* ───────── 二、綜合測驗 ───────── */
+{id:"cloze", side:true, tab:"綜合測驗", range:"11–20", title:"二、綜合測驗", info:"第 11–20 題・每題 1 分・共 10 分",
+groups:[
+{label:"11–15 頻率錯覺", text:[
+"Have you ever heard a new song or learned a new word, and [[11|suddenly it seems that you’re hearing or seeing it everywhere]]? You might be tempted to call it {11}, or even interpret it as some sign from the universe, but there’s actually a term for this occurrence: the Baader-Meinhof phenomenon.",
+"The name can be traced back to 1994, when someone noticed the German far-left group “Baader-Meinhof” mentioned twice within a single day shortly after first hearing of it. He wrote in to a newspaper, many others related, and the unusual label {12}. [[12|Now, the Baader-Meinhof phenomenon has a more clinical term]]: frequency illusion.",
+"Two cognitive processes are at work in creating the illusion. The first is selective attention: [[13|the brain’s tendency to focus on something newly learned]] and {13} everything else. Once it enters our awareness, the brain prioritizes it even though it has always been there. Confirmation bias then strengthens this effect. As we expect to see the new thing more often each {14} sighting [[14|confirms our belief]] that the world is suddenly filled with what has caught our eye.",
+"The Baader-Meinhof phenomenon may grow troubling if left unchecked. For instance, a newly diagnosed patient may over-report symptoms they have always had. To be frank, {15} to turn off this mechanism, [[15|as it is a part of how the brain operates]]. But understanding this can remind us that our perception is rarely objective. Next time the world seems to echo back what you’ve just learned, pause: the frequency hasn’t changed. Your attention has."
+], items:[
+{n:11, o:["a shocking revelation","a popular myth","a curious coincidence","an unexpected encounter"], g:["驚人的揭露","流行的迷思","奇妙的巧合","意外的相遇"], a:"C",
+ x:"剛學會的字突然到處都看得到 → 你可能會說這是「奇妙的巧合」，甚至當成宇宙的徵兆。<b>a curious coincidence</b>（curious 在此是「奇怪的」）。encounter 是遇見人，不是對這種現象的稱呼。"},
+{n:12, o:["stuck","retained","reserved","forwarded"], g:["（名稱）沿用下來","保留；保持","預訂；保留","轉寄"], a:"A",
+ x:"很多人投書附和，這個特別的名稱就「沿用下來」了，後句 Now…has a more clinical term 也證明這名稱一直被使用。<b>the name／label stuck</b>（stick 不及物：被沿用）。retain 是及物動詞，後面要有受詞。"},
+{n:13, o:["single out","tune out","pitch in","give in"], g:["挑出；單獨挑選","不理會；忽略","出力幫忙","讓步；屈服"], a:"B",
+ x:"選擇性注意：大腦專注在新學的東西，並「忽略」其他一切。focus on A and <b>tune out</b> everything else，前後語意相對。single out 是「特別挑出」，方向剛好相反。"},
+{n:14, o:["subsequent","automatic","dynamic","fundamental"], g:["隨後的；後續的","自動的","有活力的","基本的"], a:"A",
+ x:"確認偏誤：我們預期會更常看到它，於是「之後」每一次看見都證實了這個想法。<b>each subsequent sighting</b> 每一次後續的目擊（adv. subsequently）。"},
+{n:15, o:["it’s never too late","there’s a need","it’s worth a try","there’s no way"], g:["永遠不嫌晚","有必要","值得一試","不可能；沒辦法"], a:"D",
+ x:"as 表原因：因為這是大腦運作的一部分 → 「沒辦法」關掉這個機制。<b>there’s no way to V</b> 不可能…。下一句 But understanding this can remind us 也表示只能「理解」它，無法關閉。"}
+]},
+{label:"16–20 怪奇物語", text:[
+"Flickering lights, a missing child, a strange girl with psychic powers, and a terrifying monster that shouldn’t exist. From its very first episode, Stranger Things puts viewers {16}, and [[16|never quite lets them relax again]]. Since its debut on Netflix in July 2016, the show has grown into one of the most talked-about television series in recent memory, inspiring fan theories, themed merchandise, and a cultural obsession that [[17|few shows]] {17}.",
+"So what explains its extraordinary appeal? The ingredients are many. [[18|Masterful ‘80s nostalgia, a lovable cast, genuinely terrifying monsters, and a beating heart of friendship and loyalty]], skillfully woven into every episode, [[18|all]] {18} their part. Stranger Things is set in a world that feels instantly familiar and deeply relatable. Hawkins, the town where all the stories take place, looks like every small American town. The electronic soundtrack, the warm visuals, and the deliberate {19} [[19|to some beloved films and novels that audiences would immediately recognize, like E.T., The Goonies, and the works of Stephen King]], work together to evoke a fond childhood memory for viewers young and old.",
+"At its core, Stranger Things is a story about what it means to grow up. The characters’ bonds and stubborn loyalties tap into something universal. When watching the characters fight against evil, audiences root for them as if rooting for old friends. [[20|That emotional investment]] built across multiple seasons is, {20}, [[20|what transformed a clever Netflix original into a once-in-a-generation phenomenon]]."
+], items:[
+{n:16, o:["at a loss","on edge","on the spot","at risk"], g:["不知所措","緊張不安","當場；立刻","有危險"], a:"B",
+ x:"從第一集就讓觀眾「緊張不安」，而且再也沒讓他們放鬆過（never quite lets them relax again）。<b>put sb on edge</b> 使人神經緊繃。at a loss 是「困惑、不知道怎麼辦」，和 relax 不成對比。"},
+{n:17, o:["are most likely to form","have hardly become","have yet to develop","have ever achieved"], g:["最有可能形成","幾乎沒有成為","尚未發展出","曾經達到過"], a:"D",
+ x:"a cultural obsession that <b>few shows have ever achieved</b>：很少影集「曾經達到」的文化熱潮，強調它的成就罕見。few 本身已有否定意味，再接 hardly／have yet to 會變成雙重否定，語意矛盾。"},
+{n:18, o:["to play","playing","play","played"], g:["不定詞","現在分詞","原形（複數動詞）","過去式／過去分詞"], a:"C",
+ x:"找主要動詞：主詞是前面列出的四項元素，<b>all</b> 是同位語（它們全部），skillfully woven into every episode 是插入的分詞片語 → 句子還缺動詞，主詞複數、描述現在 → <b>play</b>。<b>play one’s part</b> 發揮作用。"},
+{n:19, o:["references","promotion","contributions","expansion"], g:["提及；致敬","促銷；升遷","貢獻","擴展"], a:"A",
+ x:"後面列出觀眾一看就認得的經典電影、小說（E.T.、The Goonies、Stephen King）→ 刻意「致敬、引用」。<b>references to N</b> 對…的提及。contribution to 語意不通：影集沒有「貢獻」給這些作品。"},
+{n:20, o:["in due time","against all odds","above all else","for the time being"], g:["在適當的時候","儘管困難重重","最重要的是","暫時"], a:"C",
+ x:"第二段列了很多成功因素，最後一段說情感投入「最重要」，是讓它成為現象級作品的關鍵。<b>above all (else)</b> 最重要的是。against all odds 指克服困難，文中沒有提到困難。"}
+]}
+]},
+
+/* ───────── 三、文意選填 ───────── */
+{id:"fill", side:true, tab:"文意選填", range:"21–30", title:"三、文意選填", info:"第 21–30 題・每題 1 分・共 10 分",
+groups:[
+{label:"腸腦連結",
+bank:[["A","in check","phr. 受到控制"],["B","hospitable","adj. 適宜生存的；好客的"],["C","nutrition","n. 營養"],["D","exchange","v. 交換"],["E","present","adj. 存在的"],["F","investigation","n. 研究；調查"],["G","arise","v. 出現；發生"],["H","enhance","v. 提升；增強"],["I","lead","n. 帶領；引導"],["J","in action","phr. 在運作中"]],
+text:[
+"Have you ever had [[21|butterflies in your stomach or a sudden urge to go to the bathroom when nervous]]? If so, you’ve experienced the gut-brain connection {21}. For decades, scientists assumed [[22|the gut simply followed]] the brain’s {22}. [[22|But research now suggests that the trillions of microbes in the digestive tract exert considerable control over the brain as well.]]",
+"These microbes, collectively known as the gut microbiome, do far more than simply [[23|help digest food]] to provide {23}. Through multiple channels, they constantly interact with the brain. Most directly, they {24} [[24|signals with the brain via the vagus nerve, a physical link between the brain and the gut]]. These microbes also influence the production of neurotransmitters like serotonin and GABA, both of which assist in the regulation of mood, stress, and memory. Additionally, the microbiome works with the immune system to [[25|keep inflammation]] {25}, [[25|preventing it from interfering with normal brain function]]. A balanced microbiome supports healthy brain function; however, [[26|when this delicate balance is disrupted, cognitive and emotional problems may]] {26}.",
+"Animal research has shown that mice raised without any gut bacteria tend to be more anxious, less sociable, and more hyperactive, with a reduced ability to learn or remember. Yet after specific probiotics are introduced, they show improved social and cognitive function. Human studies also suggest probiotics’ potential for boosting memory and stabilizing mood, but [[27|they remain limited in scale and require further]] {27}. In contrast, long-term antibiotic use, which can wipe out [[28|beneficial bacteria originally]] {28} [[28|in the gut]], has been linked to poorer cognitive performance and mental health issues.",
+"To {29} [[29|our cognitive and emotional well-being]], we can nurture the gut microbiome through simple daily habits. Consuming fiber-rich and fermented foods, getting adequate sleep, and engaging in regular exercise all help create a(n) {30} [[30|environment for beneficial gut bacteria]]. By taking good care of the gut microbiome, we are investing in both our mental and cognitive health."
+], items:[
+{n:21, a:"J", x:"緊張時胃裡七上八下、突然想上廁所 → 你已經體驗過腸腦連結「實際運作」了。句子已完整（experienced the connection），空格只能放副詞性片語 → <b>in action</b>。"},
+{n:22, a:"I", x:"the brain’s ___：所有格後面要名詞。腸道只是「跟隨」大腦的指揮 → <b>follow sb’s lead</b> 聽從某人帶領（lead 在此是名詞）。下一句 But…microbes exert control over the brain as well 是反轉。"},
+{n:23, a:"C", x:"provide 後面要名詞：幫忙消化食物以提供「營養」→ <b>nutrition</b>（adj. nutritious）。"},
+{n:24, a:"D", x:"主詞 they 後缺動詞，後面接 signals with the brain → <b>exchange A with B</b> 和 B 交換 A；迷走神經是腸腦之間的實體連結，訊號雙向往來。"},
+{n:25, a:"A", x:"<b>keep N in check</b> 控制、抑制…。後面 preventing it from interfering with brain function（防止它干擾大腦）說明控制發炎的目的。"},
+{n:26, a:"G", x:"助動詞 may 後接原形動詞，且句子不缺受詞 → 不及物動詞：平衡被打亂時，認知與情緒問題可能「出現」→ <b>arise</b>。"},
+{n:27, a:"F", x:"further 後面要名詞：人體研究規模有限，需要「進一步研究」→ <b>further investigation</b>。"},
+{n:28, a:"E", x:"bacteria originally ___ in the gut：省略 which are 的形容詞片語 → 原本「存在」於腸道的益菌。<b>present</b> 作形容詞「在場的、存在的」，要放在名詞後面。"},
+{n:29, a:"H", x:"To + 原形動詞，受詞是 well-being → 為了「提升」認知與情緒健康。<b>enhance</b>＝improve。"},
+{n:30, a:"B", x:"a(n) ___ environment：冠詞與名詞之間要形容詞；能讓益菌生存的「適宜」環境 → <b>hospitable</b>（以 h 發音開頭，所以題目寫 a(n)）。"}
+]}
+]},
+
+/* ───────── 四、篇章結構 ───────── */
+{id:"struct", side:true, tab:"篇章結構", range:"31–34", title:"四、篇章結構", info:"第 31–34 題・每題 2 分・共 8 分",
+groups:[
+{label:"31–34 Z 世代與絨毛玩具",
+bank:[["A","Loneliness is an equally pressing issue for Gen Z."],["B","Rather, this trend reflects an adaptive coping mechanism."],["C","This explanation, however, only captures part of the picture."],["D","As a result, many Gen Zers have abandoned traditional milestones like homeownership."],["E","Gen Zers are defining traditional notions of success and social status on their own terms."]],
+text:[
+"Walk into any Gen Zer’s bedroom today and you might find shelves lined with collectibles — plushies like Labubu and Jellycat. Clearly, plush toys are no longer just for kids. This trend reflects something deeper about the generation driving it.",
+"[[31|On the surface, this phenomenon is fueled by nostalgia.]] Plush toys offer a rare source of uncomplicated happiness in an overwhelming world. [[31|Psychologists interpret this as a form of the “Peter Pan effect,”]] where young adults cling to childhood artifacts to escape the responsibilities of maturity. {31}",
+"[[31|The economic realities facing Gen Z shed further light on this trend.]] Many feel they cannot afford the kind of adult life they had once imagined. [[32|Economic turmoil and skyrocketing costs of living have put immense pressure on them]], while footage of war on social media deepens their sense of uncertainty and instability. {32} [[32|Rather than saving for goals that now feel unattainable, they redirect their income toward small, manageable sources of happiness.]]",
+"{33} For many, buying and collecting plush toys offers unexpected [[33|relief from it]]. By joining online collector communities and attending immersive pop-up events, they transform solitary objects into shared social currency and [[33|gain a sense of belonging]] that modern life often fails to provide.",
+"[[34|The popularity of plushies among Gen Z is not a sign of immaturity.]] {34} [[34|Faced with uncertainty and pressure, they are finding new ways to experience joy and connection.]] While these choices may seem childish at times, they reveal a deliberate effort to build meaning in an increasingly unpredictable world."
+], items:[
+{n:31, a:"C", x:"本段說表面上是懷舊、彼得潘效應；下一段開頭 shed <b>further</b> light（進一步說明）帶出經濟因素 → 中間要 (C)：<b>This explanation</b> 回指懷舊的解釋，<b>however, only…part of the picture</b> 說它只說明了一部分，順勢接到下一段。"},
+{n:32, a:"D", x:"前句：經濟動盪、生活成本飆漲帶來巨大壓力（原因）→ (D) <b>As a result</b> 放棄買房等傳統里程碑（結果）→ 後句 Rather than saving for goals that now feel unattainable 的 goals 就是 (D) 的 milestones。"},
+{n:33, a:"A", x:"段首要引出新主題。後句 relief from <b>it</b>、a sense of belonging → it 指「孤獨」→ (A)。<b>equally</b> pressing 表示與前段的經濟壓力並列，是另一個同樣嚴重的問題。"},
+{n:34, a:"B", x:"前句 <b>not</b> a sign of immaturity → (B) <b>Rather</b>（而是）反映一種調適機制；後句「面對不確定與壓力，找到新的方式獲得快樂與連結」正是在說明 coping mechanism。(E) 談成功與社會地位的定義，文中沒有討論，是干擾選項。"}
+]}
+]},
+
+/* ───────── 五、閱讀測驗 ───────── */
+{id:"read", side:true, tab:"閱讀測驗", range:"35–46", title:"五、閱讀測驗", info:"第 35–46 題・每題 2 分・共 24 分",
+groups:[
+{label:"35–38 恐狼復活？", text:[
+"Their names are Romulus, Remus and Khaleesi, and they’re the first dire wolves to walk the Earth in over 10,000 years — [[35|or at least that’s what one biotech company would like you to believe]].",
+"In 2024, Colossal Biosciences announced the births of three dire wolves, extinct since the last ice age. While the young wolves have sparked great hype on social media, [[35|what Colossal did is not genuine de-extinction, but a case of conservation-washing]]. Its scientists extracted dire wolf DNA from ancient fossilized remains. After careful analysis, [[36|they isolated a handful of genes]] by identifying key genetic markers. They then edited <b>those</b> into the genomes of modern grey wolves. The modified cells were used to create embryos, which were implanted into surrogate dogs. [[38|The pups exhibit some traits of dire wolves: broader shoulders, larger bodies and pale coats.]] Impressive as this technological feat is, these pups are, at best, hybrids. [[35|Colossal’s claim that it has brought back a once-eradicated species for the first time in human history is misleading.]] It’s simply a ploy of clever marketing and emotional appeal.",
+"Before the dire wolf project, Colossal used a similar technique to engineer a “wooly mouse” — a rodent genetically modified to have mammoth-like pelts. As the leading company in the growing de-extinction movement in the US, it promises that its technologies will help restore ecological balance and bring back other extinct creatures. Meanwhile, in Europe, a group of startups is [[37|applying technology in more grounded, practical ways]]. For instance, Stream Ocean from Switzerland has developed facial recognition software to monitor fish species, and Germany’s Soilytix tracks soil health using environmental DNA. [[37|This is where technology can genuinely support biodiversity restoration]] — not through Frankensteinian genetic manipulations.",
+"Colossal has broadcast the message that extinction is reversible, but it’s not. [[35|This may create a dangerous distraction from proven solutions to the biodiversity crisis.]] The Trump administration has already cited Colossal’s claims as an excuse to reduce endangered species protections. While the public marvels at the adorable “dire-ish” wolves, biodiversity loss is snowballing. Instead of playing God with long-extinct creatures, [[35|humanity’s true priority should be to safeguard existing biodiversity and restore what’s been damaged]]."
+], items:[
+{n:35, s:"What is the main purpose of the passage?", o:["To voice concerns about a misleading biotech project.","To criticize a policy on endangered species protection.","To urge the public to protest against a biotech company.","To call for stricter restrictions on acts of conservation-washing."], g:["對一個誤導人的生技計畫表達疑慮。","批評一項瀕危物種保護政策。","呼籲大眾抗議一家生技公司。","要求更嚴格限制「保育漂綠」的行為。"], a:"A",
+ x:"作者一開頭就質疑（or at least that’s what…would like you to believe），接著說這不是真正的復育、宣稱有誤導性（misleading），最後提醒會分散保育焦點 → (A)。(B) 川普政府只是一句例子；(C)(D) 文中沒有呼籲抗議或要求立法限制。"},
+{n:36, s:"What does “those” refer to in the second paragraph?", o:["Dire wolf DNA.","Fossilized remains.","Isolated genes.","Genetic markers."], g:["恐狼 DNA。","化石遺骸。","分離出來的基因。","基因標記。"], a:"C",
+ x:"They then edited <b>those</b> into the genomes of modern grey wolves：被編輯進灰狼基因組的是前一句分離出來的 <b>a handful of genes</b> → (C)。genetic markers 只是用來「辨識」基因的標記。"},
+{n:37, s:"Why does the author mention the examples of European startups in the third paragraph?", o:["To indicate that interest in species revival is not limited to the U.S.","To imply that Europe is a global leader in conservation innovation.","To illustrate some truly effective approaches to biodiversity restoration.","To expose the flawed research design of Colossal Biosciences’ projects."], g:["指出對物種復活的興趣不限於美國。","暗示歐洲是保育創新的全球領導者。","舉例說明真正有效的生物多樣性復育做法。","揭露 Colossal 計畫的研究設計缺陷。"], a:"C",
+ x:"Meanwhile 帶出對比：歐洲新創用科技做「更實際」的事（魚類臉部辨識、環境 DNA 監測土壤），作者說 <b>This is where technology can genuinely support biodiversity restoration</b> → (C)。(A) 歐洲新創不是在做物種復活。"},
+{n:38, s:"According to the passage, which of the following is true about Colossal Biosciences?", o:["The dire wolf project came after its failed attempt at engineering a wooly mouse.","It’s the first company dedicated to the growing de-extinction movement in the US.","It used advanced genome-editing technology to bring three dire wolves back to life.","The dire wolves it created display some dire wolf traits, like a larger body and pale fur."], g:["恐狼計畫是在長毛鼠實驗失敗之後進行的。","它是美國第一家投入物種復活運動的公司。","它用先進的基因編輯技術讓三隻恐狼復活。","它創造的「恐狼」帶有部分恐狼特徵，例如體型較大、毛色淺。"], a:"D",
+ x:"第二段：The pups exhibit <b>some traits</b> of dire wolves: broader shoulders, <b>larger bodies</b> and <b>pale coats</b> → (D)。(A) 長毛鼠沒有說失敗；(B) 文中說 leading（領先的），不是 first；(C) 作者認為牠們頂多是混種，並沒有真正讓恐狼復活。"}
+]},
+{label:"39–42 女王的信", text:[
+"In 1602, Queen Elizabeth I of England wrote a letter to the Emperor of China in the hope of opening up a trade route and starting friendly relations. She entrusted the letter to George Weymouth, who had been hired by the East India Company to seek a northwest passage to the Far East. This was part of England’s broader effort to find an alternative trade route to the east, where the Portuguese and Dutch held a strong grip on trade. Weymouth carried the letter in English, accompanied by copies in Latin, Spanish and Italian.",
+"However, the letter did not arrive as planned. Weymouth, with 35 men aboard, set off from Ratcliffe on 2nd May 1602. The westward crossing of the Atlantic was uneventful, but the waters beyond proved far more challenging. Heavy fog and sheets of ice near southern Greenland blocked their path, but [[40|Weymouth pushed further into the narrow channel between Baffin Island and the Ungava Peninsula]], convinced that it might open westward into the Pacific. [[40|He led the expedition deeper into the channel, but had to turn back before reaching its far end.]] [[39|Ultimately, it was ill health that brought the exploration to a halt. On 26th July, with his crew increasingly unwell from the deprivations of the journey, Weymouth called off the voyage and headed for home]], arriving back in Dartmouth on 5th September.",
+"Interestingly, [[42|had Weymouth made landfall in China, he might not have been able to deliver the letter to Emperor Wanli]]. From around 1582, Emperor Wanli had <b>grown estranged from his role</b>. [[41|Somehow he felt he no longer belonged on the throne]], becoming reluctant to engage in state affairs. The resulting internal power struggles weakened the Empire, which was eventually overthrown by the Manchu people from the north in 1644.",
+"The letter itself, however, managed to survive. It was later found lining a bran bin on a Lancashire farm. How the letter ended up there has puzzled many. It eventually became the property of the Crosse family, who later passed it to the Lancashire County Record Office. Then in 1984, [[42|a copy was finally delivered to China]], completing the voyage Her Majesty had intended nearly four centuries earlier."
+], items:[
+{n:39, s:"What question can the passage answer?", o:["Why was the letter written in more than one language?","Why did Weymouth abandon the voyage and return to England?","How did Emperor Wanli resolve the internal power struggles?","How did the Crosse family acquire the letter?"], g:["為什麼這封信用多種語言寫？","Weymouth 為什麼放棄航行、返回英國？","萬曆皇帝如何解決內部權力鬥爭？","Crosse 家族如何取得這封信？"], a:"B",
+ x:"第二段：<b>it was ill health that brought the exploration to a halt</b>，船員身體越來越差，所以返航 → (B) 有答案。(A) 只說附了其他語言的副本，沒說原因；(C) 文中說權力鬥爭削弱國力，沒有解決；(D) How the letter ended up there has puzzled many，信怎麼到農場、怎麼成為 Crosse 家財產都沒交代。"},
+{n:40, s:"According to the passage, where did Weymouth turn back on his 1602 voyage?", img:"e3-q40.jpg", alt_img:"地圖：格陵蘭、巴芬島、Ungava 半島與大西洋，標有 A、B、C、D 四個位置", o:["A：巴芬島西側的水道","B：巴芬島北端","C：格陵蘭西南岸","D：巴芬島與 Ungava 半島之間的水道"], g:["不在兩地之間","離航線太北","只是起霧、浮冰擋路的地方","符合原文描述"], a:"D",
+ x:"他深入 <b>the narrow channel between Baffin Island and the Ungava Peninsula</b>，在到達盡頭前折返 → 地圖上夾在巴芬島與 Ungava 半島之間的 (D)。(C) 格陵蘭南方只是遇到濃霧、浮冰的地方，他之後仍繼續前進。"},
+{n:41, s:"Which of the following idioms is closest in meaning to “grown estranged from his role” in the third paragraph?", o:["Missed the mark.","Sat on the fence.","Felt out of place.","Beaten around the bush."], g:["沒達到目標；失準。","騎牆觀望；不表態。","覺得格格不入。","拐彎抹角。"], a:"C",
+ x:"下一句是同義說明：<b>he felt he no longer belonged on the throne</b>（覺得自己不再屬於王位）→ <b>feel out of place</b> 格格不入。estranged from 是「與…疏遠」。"},
+{n:42, s:"Which of the following statements is true, according to the passage?", o:["The Crosse family eventually revealed how the letter ended up on a Lancashire farm.","Arriving in China was no guarantee that the letter would reach its intended recipient.","The Queen wrote the letter, hoping to be the first to establish trade relations with China.","Nearly 400 years after the expedition, the Queen’s original letter finally made it to China."], g:["Crosse 家族最後揭開信件為何出現在農場。","就算抵達中國，也不保證信能送到收件人手上。","女王寫信，希望成為第一個與中國建立貿易關係的國家。","遠征近 400 年後，女王的信件原件終於送到中國。"], a:"B",
+ x:"第三段：<b>had Weymouth made landfall in China, he might not have been able to deliver the letter</b>（倒裝的假設語氣＝If he had made landfall…），因為萬曆皇帝不理朝政 → (B)。(A) 至今仍是謎；(C) 葡萄牙、荷蘭早已掌控東方貿易，不是「第一個」；(D) 送到中國的是 <b>a copy</b>（副本），不是原件。"}
+]},
+{label:"43–46 猴麵包樹", text:[
+"In Disney’s The Lion King, the wise mandrill Rafiki makes his home in a massive, ancient tree. In reality, this is the baobab, an African icon often called the “Tree of Life,” for it supports entire ecosystems with its thick, water-storing trunk. Yet, the survival of the baobab itself depends on the partnerships its flowers forge with creatures of the night: bats and moths.",
+"Across Africa, the baobab blooms only once a year, and its blossoms open at dusk and [[45|fade by dawn]]. Each night, just a few unfold while the rest wait for their turn. [[45|The white blossoms all hang down from the branches like lanterns]], guiding their nocturnal pollinators to visit.",
+"[[43|To attract specific visitors, baobabs in different regions have developed distinct flowers.]] [[44|In West Africa, the flowers emit a sulfur-like scent to draw the key pollinator: the large straw-colored fruit bat.]] The flowers here are big, with petals folding back, [[45|long stalks]], and deep pools of nectar, perfectly suited for the bat to feed while hanging upside down. In East Africa, the baobab blossoms are sturdier and more compact, with shorter stalks and less nectar. They have the same irresistible smell that caters to the smaller Egyptian fruit bat, [[45|which feeds by grasping the flowers rather than hanging upside down]]. [[44|Further south, the bats vanish entirely and moths take over. A sweet fragrance replaces sulfur to appeal to moths, while the flowers shrink, petals curve back only slightly, and nectar reduces to mere drops.]]",
+"[[44|Clearly, each baobab has locked its future to a single group of partners.]] Yet these alliances are surprisingly fragile. After all, it takes thousands of years for the baobab to shape its floral traits. Since birds, bees, and beetles do not pollinate baobab flowers, [[46|if climate change or habitat loss causes these bats and moths to disappear, the baobab’s reproduction would halt entirely. With no new trees growing, the survival of the species would be threatened.]] Therefore, [[46|protecting the baobab isn’t just about saving the “Tree of Life”; it’s about safeguarding the silent winged creatures of the night]] — the true Rafikis of the “Circle of Life.”"
+], items:[
+{n:43, s:"What is the third paragraph mainly about?", o:["The distribution of baobab trees across Africa.","The adaptation of baobab flowers to their pollinators.","The significance of baobab trees in African ecosystems.","The threats from climate change to the survival of baobab trees."], g:["猴麵包樹在非洲的分布。","猴麵包樹的花如何適應授粉者。","猴麵包樹在非洲生態系的重要性。","氣候變遷對猴麵包樹生存的威脅。"], a:"B",
+ x:"主題句：為了吸引特定訪客，各地的猴麵包樹發展出不同的花；接著比較西非、東非、南部的氣味、花型、花蜜量 → (B)。(A) 地區只是比較的框架；(C) 是第一段；(D) 是最後一段。"},
+{n:44, s:"According to the passage, what would most likely happen if a baobab tree from southern Africa were planted in West Africa?", o:["The baobab tree would fail to reproduce.","The baobab tree would attract more bats.","The baobab flower would smell like sulfur.","The baobab flower would produce more nectar."], g:["這棵猴麵包樹將無法繁殖。","這棵樹會吸引更多蝙蝠。","它的花會散發硫磺味。","它的花會產生更多花蜜。"], a:"A",
+ x:"推論題：南部的花是為蛾設計的（甜香、小花、花蜜只有幾滴），西非的授粉者是大型果蝠（被硫磺味吸引、需要大量花蜜）。每棵樹 locked its future to a single group of partners，而花的特徵要幾千年才能改變 → 種到西非很可能沒有合適的授粉者，無法繁殖 → (A)。(C)(D) 花的特徵不會因為移植就立刻改變。"},
+{n:45, s:"Which of the following statements is true?", o:["Baobab flowers across different regions of Africa face downward.","Baobab flowers in West Africa have shorter stalks to support larger bats.","Baobab flowers remain in full bloom for over a day to maximize pollination.","Bats in East Africa feed on nectar while hanging upside down from baobab flowers."], g:["非洲各地的猴麵包樹花都朝下開。","西非的花梗較短，以支撐較大的蝙蝠。","花會盛開超過一天，以增加授粉機會。","東非的蝙蝠倒掛在花上吸食花蜜。"], a:"A",
+ x:"第二段 Across Africa…<b>The white blossoms all hang down</b> from the branches → (A)。(B) 西非是 <b>long</b> stalks；(C) 黃昏開、黎明謝（fade by dawn），不到一天；(D) 東非的蝙蝠是抓住花朵進食，<b>rather than hanging upside down</b>。"},
+{n:46, s:"How does the author conclude the passage in the last paragraph?", o:["By providing a famous quote.","By proposing practical solutions.","By giving an ecological warning.","By summarizing research findings."], g:["引用名言。","提出實際的解決方法。","提出生態警訊。","總結研究發現。"], a:"C",
+ x:"最後一段：若氣候變遷或棲地喪失使蝙蝠和蛾消失，猴麵包樹的繁殖會完全停止、物種生存受威脅，所以要保護這些夜間授粉者 → 生態警訊 (C)。(A) Circle of Life 只是呼應獅子王，不是引用名言；(B) 沒有提出具體做法。"}
+]}
+]},
+
+/* ───────── 第貳部分：混合題 ───────── */
+{id:"mix", tab:"混合題", range:"47–50", title:"第貳部分：混合題", info:"第 47–50 題・共 10 分（47–48 填空 4 分、49 多選 4 分、50 簡答 2 分）",
+groups:[
+{label:"47–50 拉帕努伊展覽", text:[
+"The exhibition <i>Rapa Nui: Echoes of the Moai</i> explores the heritage of the Rapa Nui, a civilization developed on [[47|one of the most isolated islands on Earth]]. The Moai, their iconic stone statues, are only part of their story. The six galleries ahead take you on a journey into their enduring legacy.",
+"<b>A. The Navel of the World</b><br>The Rapa Nui called their home <i>Te Pito o Te Henua</i>, “the Navel of the World,” as it was the very center of their universe. Guided only by instinct, the first Polynesians crossed the vast Pacific and [[48|prospered]] with limited resources. Step closer to a model of a <i>va’a</i> canoe and ancient fishing tools, and discover how they made the island their home.",
+"<b>B. The Moai Workshop</b><br>At the foot of the Rano Raraku volcano, hundreds of Moai still rest unfinished in the earth. How did a stone-age society carve gigantic statues without metal? The quarry landscape, unfinished figures, and stone tools known as <i>toki</i> reveal how a people [[48|at the height of their prosperity]] transformed volcanic rock into monumental works.",
+"<b>C. Guardians of Rapa Nui</b><br>In front of you stands a full-scale Moai replica set against an ocean backdrop. Like the originals, it faces inland, watching over the living. [[49|The Rapa Nui believed that each Moai carried <i>mana</i> — a sacred spiritual force that protected those before it.]] But how did an 80-ton giant travel across the island? Look closer and discover how the Moai “walked.”",
+"<b>D. Between Two Worlds</b><br>What connects the world of the living and the dead? Meet the Moai Kavakava, carved wooden figures representing deceased ancestors. They were often hung in homes as protection against evil. [[49|Alongside them are the Rongorongo tablets, which preserved sacred chants sung to connect with ancestors.]] To this day, the script remains one of the world’s undeciphered writings.",
+"<b>E. The Birdman Cult</b><br>After Moai-based beliefs declined in the 16th century, a new religious order emerged to ease tribal conflict. Step into an interactive simulation of the Birdman ritual, where you become a warrior, racing against rivals to retrieve the first sooty tern egg. [[49|The winner will be recognized as the divinely chosen leader.]] Will you be the one?",
+"<b>F. Legacy of Resilience</b><br>What does it take to bring a culture back from the edge of collapse? In the 19th century, [[50|resources were few and far between]]. Disease, forced labor, and displacement nearly silenced their culture for good. Yet their story did not end there. Today, the Rapa Nui, guided by their <i>mana</i>, continue to reclaim their language, traditions, and identity."
+],
+items:[
+{n:47, qn:"47–48", s:"下列簡短敘述摘記上方文章重點。請從文章中找出兩個單詞，分別填入下列句子空格中，並視句型結構需要做適當的字形變化，使句子語意完整，語法正確，並符合全文文意。每格限填一個單詞（word）。（填充題，4 分）<br>The exhibition <i>Rapa Nui: Echoes of the Moai</i> highlights how the resilient Rapa Nui, despite living in {47} from the rest of the world, left behind a remarkable legacy. Their monumental Moai, ancestral artifacts, and sacred rituals reflect a once-{48} civilization that reached its peak before the 19th-century crises.", f:"isolation", a:"isolation",
+ x:"開頭：one of the most <b>isolated</b> islands on Earth → 介系詞 in 後面要名詞 → <b>isolation</b>。<b>live in isolation from N</b> 與…隔絕地生活。寫 isolated 會因詞性錯誤被扣分。"},
+{n:48, f:"prosperous", a:"prosperous",
+ x:"A 展廳 <b>prospered</b>、B 展廳 at the height of their <b>prosperity</b> → 空格在冠詞 a 和名詞 civilization 之間，要形容詞 → <b>prosperous</b>（once-prosperous 曾經繁榮的）。後面 reached its peak 呼應「繁榮」。"},
+{n:49, m:true, s:"A student group is filming a micro-documentary titled “The Sacred Spirit of the Rapa Nui.” They need more information on the following topics:<br>(1) the texts of ancestral chants<br>(2) the icons of sacred power<br>(3) the selection of divine leaders<br>Which galleries can provide them with the information they need?<br>請選出展廳名稱前的英文大寫字母（如 A、B、C 等）。（多選題，4 分）", img:"e3-gallery.jpg", alt_img:"展覽平面圖：A. The Navel of the World、B. The Moai Workshop、C. Guardians of Rapa Nui、D. Between Two Worlds、E. The Birdman Cult、F. Legacy of Resilience", o:["The Navel of the World","The Moai Workshop","Guardians of Rapa Nui","Between Two Worlds","The Birdman Cult","Legacy of Resilience"], g:["世界的肚臍（定居與繁榮）","石像工坊（雕刻技術）","拉帕努伊的守護者（Moai 與 mana）","兩個世界之間（祖先、頌歌文字）","鳥人祭儀（選出神選領袖）","韌性的傳承（19 世紀危機與復興）"], a:"CDE",
+ x:"(1) 祖先頌歌的文字 → D：Rongorongo tablets preserved <b>sacred chants</b> sung to connect with <b>ancestors</b>。(2) 神聖力量的象徵 → C：each Moai carried <b>mana — a sacred spiritual force</b>。(3) 神選領袖的選拔 → E：贏家 recognized as the <b>divinely chosen leader</b>。B 雖然有 Moai，但講的是雕刻技術，不是神聖力量。"},
+{n:50, s:"Which <b>phrase</b> in Gallery F is used to describe things that are “rare or hard to find”?（簡答題，2 分） {50}", f:"few and far between", a:"few and far between",
+ x:"F 展廳：In the 19th century, resources were <b>few and far between</b>（稀少、難得）。題目問 phrase，要寫完整的四個字，照原文抄寫即可。"}
+]}
+]},
+
+/* ───────── 第參部分：非選擇題 ───────── */
+{id:"open", tab:"非選擇題", range:"中譯英・作文", title:"第參部分：非選擇題", info:"中譯英 2 題共 8 分・英文作文 20 分",
+groups:[
+{label:"中譯英", note:"每題 4 分", items:[
+{n:51, d:"譯1", t:"tr", s:"曾在外語教學中佔有重要地位的文法，如今已不再受到多數學習者的重視。", f:"參考譯文", a:"譯",
+ r:"Grammar, which once played an important role in foreign language teaching, is no longer valued by most learners.",
+ rs:["Grammar, which used to play a significant role in foreign language education, is now no longer valued by most learners.","Grammar once held an important place in foreign language teaching, but it is no longer valued by most learners today.","Grammar, which once occupied an important position in foreign language instruction, is now no longer taken seriously by most learners.","Most learners no longer attach importance to grammar, which once played a vital part in foreign language teaching."],
+ alt:["play an important role in → play an important part in／hold an important place in／occupy an important position in","once → used to V","important → significant／vital／key","teaching → education／instruction","no longer → not…any longer／not…anymore","be valued by → be taken seriously by／attach importance to N（主動）"],
+ x:"主幹：<b>Grammar is no longer valued by most learners</b>（被動：文法「受到」重視）。「曾在…佔有重要地位的」用非限定關係子句 <b>, which once played…,</b> 補充說明，前後要有逗號。once 搭配過去式，如今用現在式，時態要分清楚。no longer 放在 be 動詞後面。"},
+{n:52, d:"譯2", t:"tr", s:"事實上，能正確使用文法確實可以幫助我們有效溝通並避免不必要的誤解。", f:"參考譯文", a:"譯",
+ r:"In fact, being able to use grammar correctly can indeed help us communicate effectively and avoid unnecessary misunderstandings.",
+ rs:["In fact, the ability to use grammar correctly can indeed help us communicate effectively and avoid needless misunderstandings.","Actually, being able to use grammar properly does help us communicate efficiently and prevent unnecessary misunderstandings.","As a matter of fact, if we can use grammar correctly, we can indeed communicate effectively and avoid unnecessary misunderstandings.","In fact, using grammar accurately can truly enable us to communicate effectively and avoid unnecessary misunderstandings."],
+ alt:["in fact → actually／as a matter of fact","being able to V → the ability to V","correctly → properly／accurately","indeed → truly／does + 原形（加強語氣）","help sb (to) V → enable sb to V","avoid → prevent","unnecessary → needless"],
+ x:"主詞是一件事 → 動名詞片語 <b>being able to use grammar correctly</b>（或 the ability to V）。<b>help us + 原形 V and 原形 V</b>：communicate 和 avoid 要平行。「確實」可用 indeed，或用助動詞 do／does 加強語氣（does help）。misunderstanding 可數，「誤解」泛指用複數。和第 1 題連貫：第 1 題說文法不受重視，第 2 題轉折說它其實很有用。"}
+]},
+{label:"英文作文", note:"至少 120 字", items:[
+{n:53, d:"作文", t:"es", s:"提示：在學校課程中，學生有許多上台報告的機會，報告的形式也很多元。請參照圖A和圖B，寫一篇英文作文。第一段描述並比較這兩種報告形式，說明它們各自帶給學生的優點和挑戰；第二段則根據你個人經驗，說明哪一種報告形式對你最有幫助，並解釋原因。", img:"e3-essay.jpg", alt_img:"圖A：一位學生獨自在書桌前用電腦準備，再獨自上台報告。圖B：一組學生圍著電腦討論，再一起站在台上報告。", f:"範文", a:"範",
+ r:"<p>Picture A shows a student preparing and giving a presentation alone, while Picture B shows students discussing their ideas and presenting as a team. An individual presentation allows students to work at their own pace and develop independent thinking. However, one person must handle every task and face the audience alone. A group presentation, by contrast, enables students to share the workload and learn from different viewpoints. Its main challenges include arranging meetings, dividing tasks fairly, and making sure everyone contributes.</p><p>For me, group presentations have been more helpful. Last semester, my classmates and I gave a report on plastic waste. I was responsible for organizing the information, while others designed the slides and prepared examples. During practice, a teammate noticed that my explanation was unclear and suggested a simpler way to express it. Her advice helped me speak more confidently. Although we sometimes disagreed, we learned to listen and reach compromises. Through this experience, I not only improved my speaking skills but also became a more cooperative and responsible learner.</p>",
+ alt:["give a presentation 上台報告","individual／group presentation 個人／小組報告","work at one’s own pace 依自己的步調","independent thinking 獨立思考","share the workload 分擔工作量","divide tasks fairly 公平分工","stage fright 怯場","free rider 搭便車的組員","reach a compromise 達成妥協","by contrast／on the other hand 相較之下"],
+ x:"<b>第一段</b>：用 while／whereas 對照兩張圖，再分別寫個人報告、小組報告的「優點」和「挑戰」，四點都要寫到，用 However、by contrast 讓比較清楚。<b>第二段</b>：一開始就表明選哪一種（For me, …），接著寫一個具體的報告經驗（主題、分工、遇到的問題），最後寫學到什麼、回應「為什麼最有幫助」。字數至少 120 字，範文約 171 字；範文中的個人經驗為示範用。"}
+]}
+]},
+
+/* ───────── 答案總表 ───────── */
+{id:"key", tab:"答案總表", range:"1–50", title:"答案總表", info:"點格子顯示答案，或用「全部顯示」", key:true}
+]
+},
+
+{
 id: "bbk115-e4",
 name: "北北基模考 E4",
 sub: "北北基 115 學年度學測聯合模擬考試・英文考科（115-E4）",

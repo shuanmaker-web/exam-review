@@ -217,7 +217,8 @@ const gkey=s=>exam().id+':'+s.id;
 const curGi=s=>{const i=P.grp[gkey(s)]||0;return s.groups&&s.groups[i]?i:0};
 function buildIndex(){IDX={};exam().secs.forEach(s=>(s.groups||[]).forEach((g,gi)=>g.items.forEach(it=>{IDX[it.n]={s,g,gi,it}})))}
 const isOn=n=>{const x=IDX[n];return !!x&&(rset().has(n)||allset().has(x.s.id))};
-const isA=(it,i)=>it.m?it.a.includes(L[i]):L[i]===it.a;
+const LT=(it,i)=>it.m?'ABCDEFGH'[i]:L[i];
+const isA=(it,i)=>it.m?it.a.includes(LT(it,i)):L[i]===it.a;
 const TX=it=>it.t==='tr'||it.t==='es';
 const bankOf=(g,a)=>g.bank&&g.bank.find(b=>b[0]===a);
 function fill(it,g){if(it.f)return it.f;if(it.m)return it.a.split('').map(x=>`(${x})`).join('');if(it.o)return it.o[L.indexOf(it.a)];const b=bankOf(g,it.a);return b?b[1]:it.a}
@@ -229,7 +230,7 @@ function blank(n){const x=IDX[n];if(!x)return `{${n}}`;const on=isOn(n);
  return `<span class="blank${on?' on':''}" role="button" tabindex="0" data-q="${n}" aria-label="第 ${n} 題"><b>${n}</b><span class="fl">${on?fill(x.it,x.g):(x.it.h||'')}</span></span>`}
 const fmt=t=>t.replace(/\[\[([\d ]+)\|([\s\S]*?)\]\]/g,(m,k,s)=>`<span class="ev${k.split(' ').some(n=>isOn(+n))?' on':''}" data-ev="${k}">${s}</span>`).replace(/\{(\d+)\}/g,(m,n)=>blank(+n));
 function opts(it){const on=isOn(it.n),long=it.o.some(o=>o.length>26);
- return `<div class="opts${long?' long':it.o.length>4?' six':''}">${it.o.map((o,i)=>`<span class="op${on&&isA(it,i)?' ok':''}"><i>(${L[i]})</i>${o}</span>`).join('')}</div>`}
+ return `<div class="opts${long?' long':it.o.length>4?' six':''}">${it.o.map((o,i)=>`<span class="op${on&&isA(it,i)?' ok':''}"><i>(${LT(it,i)})</i>${o}</span>`).join('')}</div>`}
 const qn=it=>`<span class="qn" role="button" tabindex="0" data-q="${it.n}">${it.qn||it.d||it.n}</span>`;
 const qimg=it=>it.img?`<img class="qimg" src="${it.img}" alt="${it.alt_img||''}" loading="lazy">`:'';
 function qHtml(it){const on=isOn(it.n);
@@ -249,7 +250,7 @@ function paper(g,side){let h='';
 /* ---------- notes ---------- */
 const plain=t=>t.replace(/\[\[[\d ]+\|([\s\S]*?)\]\]/g,'$1');
 function qbox(it,on,ex){let h='<span class="qb">';if(it.s)h+=`<span class="qt">${plain(it.s)}</span>`;h+=qimg(it);
- h+=`<span class="gl">${it.o.map((o,i)=>`<span class="${on&&isA(it,i)?'ok':''}"><i>(${L[i]})</i>${o}${ex&&it.g?`<em>${it.g[i]}</em>`:''}</span>`).join('')}</span>`;
+ h+=`<span class="gl">${it.o.map((o,i)=>`<span class="${on&&isA(it,i)?'ok':''}"><i>(${LT(it,i)})</i>${o}${ex&&it.g?`<em>${it.g[i]}</em>`:''}</span>`).join('')}</span>`;
  return h+'</span>'}
 /* 右側卡片：「答案」只顯示答案（文章同步標出證據句）；「解析」顯示說明、選項中譯、替換說法 */
 function note(n,side){const {it,g}=IDX[n],on=isOn(n),ex=on&&xset().has(n),sq=side&&it.o;
@@ -261,7 +262,7 @@ function note(n,side){const {it,g}=IDX[n],on=isOn(n),ex=on&&xset().has(n),sq=sid
  if(on&&it.rs)h+=`<span class="alt refs"><b>其他可接受的譯法</b>${it.rs.map(r=>`<span>${r}</span>`).join('')}</span>`;
  if(ex){
   if(it.x)h+=`<span class="ex">${it.x}</span>`;
-  if(it.g&&!sq)h+=`<span class="gl">${it.o.map((o,i)=>`<span class="${isA(it,i)?'ok':''}"><i>(${L[i]})</i>${o}<em>${it.g[i]}</em></span>`).join('')}</span>`;
+  if(it.g&&!sq)h+=`<span class="gl">${it.o.map((o,i)=>`<span class="${isA(it,i)?'ok':''}"><i>(${LT(it,i)})</i>${o}<em>${it.g[i]}</em></span>`).join('')}</span>`;
   if(it.alt)h+=`<span class="alt"><b>替換說法</b>${it.alt.map(a=>`<span>${a}</span>`).join('')}</span>`}
  return h+'</span></div>'}
 
